@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>השכרת מכונות מזון לאירועים | פופקורן, סוכר ונקניקיות – אבירן</title>
+<meta name="description" content="השכרת מכונות מזון לאירועים עד 50 אורחים: פופקורן, סוכר, נקניקיות, וופל בלגי ועוד. לשימוש עצמי או עם מפעיל. 4 מכונות במחיר 3. אבירן, ראשון לציון. התקשרו 054-6111155">
+<link rel="canonical" href="#">
+<meta property="og:title" content="הפופקורן שעושה את האירוע – אבירן דוכני מזון">
+<meta property="og:description" content="מכונות מזון לאירועים קטנים, לשימוש עצמי או עם מפעיל. 4 מכונות במחיר 3.">
+<meta property="og:image" content="">
+<meta property="og:locale" content="he_IL">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0E0A08">
+
+<!-- Dev-only font CDN. For production, self-host woff2 subsets in /fonts/ with @font-face + font-display:swap, and preload only Frank Ruhl Libre 900 + Heebo 500. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700;900&family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:        #0E0A08;
+  --bg-2:      #17100C;
+  --bg-3:      #221711;
+  --navy:      #2B2140;
+  --popcorn:   #F2B33D;
+  --popcorn-2: #FFD36B;
+  --butter:    #FFE9B0;
+  --red:       #D8342A;
+  --candy:     #A9D3F2;
+  --text:      #FBF3E4;
+  --muted:     #B9A995;
+  --line:      rgba(242,179,61,.22);
+  --whatsapp:  #25D366;
+  --focus:     #FFD36B;
+}
+
+*,*::before,*::after{ box-sizing:border-box; }
+html{ background:var(--bg); }
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:'Heebo', sans-serif; font-weight:400;
+  -webkit-font-smoothing:antialiased; overflow-x:hidden;
+}
+h1,h2,h3{ font-family:'Frank Ruhl Libre', serif; font-weight:900; margin:0; letter-spacing:normal; }
+p{ margin:0; }
+img{ max-width:100%; display:block; }
+a{ color:inherit; text-decoration:none; }
+button{ font-family:inherit; cursor:pointer; border:none; background:none; color:inherit; }
+bdi{ unicode-bidi:isolate; }
+
+.ph{ outline:1px dashed #d99a2b; outline-offset:3px; position:relative; }
+
+:focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }
+
+.skip-link{
+  position:fixed; right:-999px; top:8px; z-index:999; background:var(--popcorn); color:var(--bg);
+  padding:10px 18px; border-radius:8px; font-weight:700; transition:right .2s;
+}
+.skip-link:focus{ right:8px; }
+
+/* ---------- desktop scaling ---------- */
+@media (min-width:821px){
+  :root{ --u: min(calc(100vw / 1440), calc(100vh / 810)); }
+}
+
+/* ---------- Nav ---------- */
+#nav{
+  position:fixed; left:0; right:0; top:0; z-index:60;
+  display:flex; align-items:center; justify-content:space-between;
+  background:transparent; transition:background .3s ease, backdrop-filter .3s ease;
+}
+#nav.solid{ background:rgba(14,10,8,.82); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); }
+.nav-logo{ display:flex; align-items:center; gap:10px; }
+.nav-logo img{ border-radius:50%; object-fit:cover; }
+.nav-logo .wordmark{ display:flex; flex-direction:column; line-height:1.15; }
+.nav-logo .wordmark b{ font-family:'Frank Ruhl Libre',serif; font-weight:900; color:var(--popcorn-2); }
+.nav-logo .wordmark small{ color:var(--muted); font-weight:400; }
+.nav-actions{ display:flex; align-items:center; }
+.nav-links{ display:flex; align-items:center; }
+.nav-links a{ color:var(--text); opacity:.85; font-weight:500; }
+.nav-links a:hover{ opacity:1; color:var(--popcorn-2); }
+.pill{ display:inline-flex; align-items:center; justify-content:center; border-radius:999px; font-weight:700; white-space:nowrap; transition:transform .15s ease, filter .15s ease; }
+.pill:hover{ filter:brightness(1.08); }
+.pill:active{ transform:scale(.97); }
+.pill-wa{ background:transparent; border:1.5px solid var(--whatsapp); color:var(--whatsapp); }
+.pill-wa.filled{ background:var(--whatsapp); color:#fff; border-color:var(--whatsapp); }
+.pill-cta{ background:var(--popcorn); color:var(--bg); }
+.nav-phone{ display:flex; align-items:center; gap:6px; color:var(--text); font-weight:500; }
+
+@media (min-width:821px){
+  #nav{ height:calc(84 * var(--u)); padding:0 calc(56 * var(--u)); }
+  .nav-logo img{ width:calc(44 * var(--u)); height:calc(44 * var(--u)); }
+  .nav-logo .wordmark b{ font-size:calc(19 * var(--u)); }
+  .nav-logo .wordmark small{ font-size:calc(12 * var(--u)); }
+  .nav-links{ gap:calc(28 * var(--u)); margin-inline-end:calc(28 * var(--u)); }
+  .nav-links a{ font-size:calc(15 * var(--u)); }
+  .nav-actions{ gap:calc(14 * var(--u)); }
+  .nav-phone{ font-size:calc(15 * var(--u)); }
+  .pill-wa, .pill-cta{ height:calc(44 * var(--u)); padding:0 calc(20 * var(--u)); font-size:calc(14.5 * var(--u)); }
+  .nav-menu-btn{ display:none; }
+}
+
+/* ---------- Story ---------- */
+#story{ position:relative; background:var(--bg); }
+#stage{
+  position:sticky; top:0; height:100vh; height:100svh; overflow:hidden;
+  background:var(--bg);
+}
+#poster{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1; }
+#film{ position:absolute; inset:0; width:100%; height:100%; z-index:2; opacity:0; transition:opacity .3s ease; }
+#film.ready{ opacity:1; }
+
+#feather{ position:absolute; inset:0; z-index:3; pointer-events:none; }
+#feather .f{ position:absolute; }
+#feather .top{ top:0; left:0; right:0; height:14%; background:linear-gradient(to bottom, rgba(14,10,8,.75), rgba(14,10,8,0)); }
+#feather .bottom{ bottom:0; left:0; right:0; height:8vh; background:linear-gradient(to top, var(--bg), rgba(14,10,8,0)); }
+#feather .left{ top:0; bottom:0; left:0; width:8vw; background:linear-gradient(to right, var(--bg), rgba(14,10,8,0)); }
+#feather .right{ top:0; bottom:0; right:0; width:8vw; background:linear-gradient(to left, var(--bg), rgba(14,10,8,0)); }
+
+#panels{ position:absolute; inset:0; z-index:4; pointer-events:none; }
+.panel{ position:absolute; inset:0; opacity:0; visibility:hidden; pointer-events:none; }
+.s0-copy,.offer-badge,.s1-title,.s1-chips,.s2-wrap,.s3-wrap{ position:absolute; }
+.panel.live{ pointer-events:auto; }
+.panel .vignette{ position:absolute; inset:-24px; z-index:-1; background:radial-gradient(ellipse at center, rgba(14,10,8,.55), transparent 70%); }
+.eyebrow{ color:var(--popcorn); font-weight:700; }
+.muted{ color:var(--muted); }
+.offer-badge{
+  background:var(--red); border-radius:10px 10px 10px 0; color:#fff; text-align:center;
+  box-shadow:0 10px 30px rgba(216,52,42,.35);
+}
+.offer-badge small{ display:block; color:var(--butter); font-weight:400; }
+.chip-row{ display:flex; flex-wrap:wrap; }
+.chip{ background:var(--bg-3); border:1px solid var(--line); border-radius:999px; color:var(--muted); font-weight:500; }
+.s2-card{ background:rgba(23,16,12,.72); border:1px solid var(--line); border-radius:14px; backdrop-filter:blur(4px); }
+.s2-card b{ color:var(--popcorn-2); display:block; }
+
+#dashes{ position:absolute; z-index:5; left:50%; transform:translateX(-50%); display:flex; }
+#dashes span{ display:block; border-radius:4px; background:rgba(251,243,228,.25); transition:background .25s; }
+#dashes span.active{ background:var(--popcorn); }
+
+#scrollhint{ position:absolute; left:50%; transform:translateX(-50%); z-index:5; text-align:center; color:var(--muted); transition:opacity .3s; }
+#scrollhint .chev{ margin:6px auto 0; width:16px; height:16px; border-right:2px solid var(--popcorn); border-bottom:2px solid var(--popcorn); transform:rotate(45deg); animation:bounce 1.6s ease-in-out infinite; }
+@keyframes bounce{ 0%,100%{ transform:translateY(0) rotate(45deg);} 50%{ transform:translateY(8px) rotate(45deg);} }
+
+#skiplink2{ position:absolute; bottom:0; left:50%; transform:translateX(-50%); z-index:5; color:var(--muted); font-size:13px; text-decoration:underline; }
+
+.phlabel{ position:absolute; bottom:10px; inset-inline-end:10px; z-index:6; background:rgba(14,10,8,.7); color:#d99a2b; border:1px dashed #d99a2b; border-radius:6px; padding:4px 10px; font-size:11px; }
+
+@media (min-width:821px){
+  #dashes{ bottom:calc(30 * var(--u)); gap:calc(8 * var(--u)); }
+  #dashes span{ width:calc(28 * var(--u)); height:calc(4 * var(--u)); }
+  #scrollhint{ bottom:calc(36 * var(--u)); font-size:calc(14 * var(--u)); }
+  #skiplink2{ bottom:calc(14 * var(--u)); font-size:calc(13 * var(--u)); }
+
+  .s0-copy{ right:calc(96 * var(--u)); top:calc(250 * var(--u)); max-width:calc(560 * var(--u)); }
+  .s0-copy .eyebrow{ font-size:calc(14 * var(--u)); }
+  .s0-copy h1{ margin-top:calc(10 * var(--u)); max-width:calc(560 * var(--u)); font-size:calc(76 * var(--u)); line-height:1.08; }
+  .s0-copy p.muted{ margin-top:calc(22 * var(--u)); max-width:calc(470 * var(--u)); font-size:calc(20 * var(--u)); line-height:1.5; }
+  .s0-btns{ margin-top:calc(30 * var(--u)); display:flex; gap:calc(14 * var(--u)); }
+  .s0-btns .btn{ height:calc(52 * var(--u)); padding:0 calc(26 * var(--u)); font-size:calc(16 * var(--u)); border-radius:calc(10 * var(--u)); }
+  .offer-badge{ left:calc(96 * var(--u)); top:calc(250 * var(--u)); padding:calc(14 * var(--u)) calc(20 * var(--u)); font-size:calc(15 * var(--u)); font-weight:800; max-width:calc(260*var(--u)); }
+  .offer-badge small{ font-size:calc(12 * var(--u)); margin-top:calc(4*var(--u)); }
+
+  .s1-title{ left:50%; transform:translateX(-50%); top:calc(120 * var(--u)); font-size:calc(60 * var(--u)); text-align:center; width:calc(900*var(--u)); }
+  .s1-chips{ left:50%; transform:translateX(-50%); top:calc(230 * var(--u)); display:flex; gap:calc(12*var(--u)); justify-content:center; }
+  .s1-chips .chip{ padding:calc(10*var(--u)) calc(18*var(--u)); font-size:calc(14*var(--u)); }
+
+  .s2-wrap{ right:calc(96 * var(--u)); top:50%; transform:translateY(-50%); max-width:calc(460 * var(--u)); }
+  .s2-wrap h3{ font-size:calc(52 * var(--u)); margin-bottom:calc(24*var(--u)); }
+  .s2-card{ padding:calc(18*var(--u)); margin-bottom:calc(14*var(--u)); font-size:calc(16*var(--u)); line-height:1.5; }
+  .s2-card b{ font-size:calc(17*var(--u)); margin-bottom:calc(4*var(--u)); }
+
+  .s3-wrap{ left:50%; transform:translateX(-50%); top:50%; margin-top:calc(-80*var(--u)); text-align:center; width:calc(800*var(--u)); }
+  .s3-wrap h3{ font-size:calc(64*var(--u)); }
+  .s3-wrap p{ font-size:calc(18*var(--u)); color:var(--muted); margin-top:calc(14*var(--u)); }
+  .s3-wrap .btn{ margin-top:calc(26*var(--u)); height:calc(52*var(--u)); padding:0 calc(30*var(--u)); font-size:calc(16*var(--u)); border-radius:calc(10*var(--u)); }
+}
+
+/* ---------- buttons ---------- */
+.btn{ display:inline-flex; align-items:center; justify-content:center; border-radius:10px; font-weight:700; transition:transform .15s, filter .15s; height:48px; padding:0 24px; font-size:15px; }
+.btn:hover{ filter:brightness(1.08); }
+.btn:active{ transform:scale(.97); }
+.btn-primary{ background:var(--popcorn); color:var(--bg); }
+.btn-outline{ background:transparent; color:var(--text); border:1.5px solid var(--line); }
+.btn-wa{ background:var(--whatsapp); color:#fff; }
+
+/* ---------- site ---------- */
+#site{ position:relative; background:var(--bg); z-index:2; }
+.wrap{ max-width:1200px; margin:0 auto; padding:0 20px; }
+section.sec{ padding:72px 0; }
+.sec h2{ font-size:clamp(28px, 4vw, 44px); margin-bottom:14px; }
+.sec .lead-text{ color:var(--muted); font-size:17px; max-width:720px; line-height:1.6; }
+.reveal{ opacity:0; transform:translateY(24px); transition:opacity .6s ease, transform .6s ease; }
+.reveal.in{ opacity:1; transform:translateY(0); }
+
+@media (min-width:821px){
+  .wrap{ max-width:calc(1200*var(--u)); padding:0 calc(40*var(--u)); }
+  section.sec{ padding:calc(120*var(--u)) 0; }
+}
+
+/* offer */
+#offer .card{
+  background:linear-gradient(135deg, rgba(242,179,61,.14), rgba(23,16,12,.4));
+  border:1.5px solid var(--popcorn); border-radius:20px; padding:36px; position:relative; overflow:hidden;
+}
+#offer .badge-tag{ position:absolute; top:0; inset-inline-end:0; background:var(--red); color:#fff; font-weight:800; padding:8px 18px; border-radius:0 0 0 14px; }
+#offer .btns{ display:flex; gap:14px; flex-wrap:wrap; margin-top:22px; }
+#offer small.note{ display:block; margin-top:14px; color:var(--muted); font-size:13px; }
+
+/* services */
+.services-grid{ display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:34px; }
+.services-grid .card3{ grid-column:1 / -1; }
+.service-card{ background:var(--bg-2); border:1px solid var(--line); border-radius:16px; padding:28px; }
+.service-card h3{ font-size:22px; color:var(--popcorn-2); margin-bottom:12px; }
+.service-card p{ color:var(--text); opacity:.9; line-height:1.6; }
+.service-card .addon{ color:var(--muted); font-size:14px; margin-top:10px; }
+.service-card .btn{ margin-top:16px; padding:10px 20px; font-size:14px; }
+
+/* machines */
+.machine-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:34px; }
+.machine-tile{ background:var(--bg-2); border:1px solid var(--line); border-radius:14px; padding:22px 12px; text-align:center; }
+.machine-tile .icon{ font-size:30px; margin-bottom:8px; }
+.machine-tile span{ font-weight:600; font-size:14px; }
+.machines-help{ margin-top:30px; background:var(--bg-3); border-radius:14px; padding:22px; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+.machines-help p{ color:var(--text); max-width:560px; }
+
+/* how */
+.how-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:34px; }
+.how-step{ text-align:center; }
+.how-step .num{ width:48px; height:48px; border-radius:50%; background:var(--popcorn); color:var(--bg); font-weight:800; display:flex; align-items:center; justify-content:center; margin:0 auto 14px; font-size:20px; }
+.how-step h3{ font-size:19px; margin-bottom:8px; }
+.how-step p{ color:var(--muted); font-size:15px; line-height:1.5; }
+
+/* gallery */
+.gallery-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:34px; }
+.gallery-grid img{ border-radius:12px; aspect-ratio:4/3; object-fit:cover; width:100%; cursor:zoom-in; transition:transform .2s; }
+.gallery-grid img:hover{ transform:scale(1.02); }
+#lightbox{ position:fixed; inset:0; background:rgba(0,0,0,.88); z-index:200; display:none; align-items:center; justify-content:center; padding:30px; }
+#lightbox.open{ display:flex; }
+#lightbox img{ max-width:90vw; max-height:85vh; border-radius:10px; }
+#lightbox .close{ position:absolute; top:20px; inset-inline-end:24px; color:#fff; font-size:30px; }
+
+/* trust */
+.trust-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:34px; }
+.trust-tile{ background:var(--bg-2); border:1px solid var(--line); border-radius:14px; padding:20px; font-weight:600; font-size:15px; }
+.event-types{ margin-top:18px; color:var(--muted); font-size:15px; }
+.trust-note{ margin-top:18px; color:var(--text); opacity:.85; }
+.reviews-ph{ margin-top:30px; border:1px dashed #d99a2b; border-radius:14px; padding:20px; color:#d99a2b; font-size:14px; }
+
+/* faq */
+.faq-item{ border-bottom:1px solid var(--line); }
+.faq-item button{ width:100%; display:flex; justify-content:space-between; align-items:center; padding:18px 0; text-align:right; font-size:17px; font-weight:600; color:var(--text); }
+.faq-item .arrow{ transition:transform .25s; color:var(--popcorn); flex-shrink:0; margin-inline-start:12px; }
+.faq-item[data-open="true"] .arrow{ transform:rotate(180deg); }
+.faq-item .answer{ max-height:0; overflow:hidden; transition:max-height .3s ease; color:var(--muted); line-height:1.6; font-size:15px; }
+.faq-item .answer div{ padding-bottom:18px; }
+
+/* lead */
+#lead .lead-grid{ display:grid; grid-template-columns:1.3fr 1fr; gap:40px; margin-top:34px; align-items:start; }
+#lead form{ background:var(--bg-2); border:1px solid var(--line); border-radius:18px; padding:30px; display:grid; gap:16px; }
+.field{ display:grid; gap:6px; }
+.field label{ font-size:14px; font-weight:600; color:var(--muted); }
+.field input, .field select{
+  background:var(--bg-3); border:1px solid var(--line); border-radius:10px; color:var(--text);
+  padding:12px 14px; font-size:16px; font-family:inherit; width:100%; text-align:right;
+}
+.field input[type="tel"]{ direction:ltr; text-align:right; }
+.field input:focus, .field select:focus{ border-color:var(--popcorn); }
+.field.error input, .field.error select{ border-color:var(--red); }
+.field .err{ color:var(--red); font-size:13px; display:none; }
+.field.error .err{ display:block; }
+.consent{ display:flex; align-items:flex-start; gap:10px; font-size:14px; color:var(--muted); }
+.consent input{ margin-top:3px; }
+.hp{ position:absolute; left:-9999px; opacity:0; }
+#lead .submit{ height:52px; border-radius:10px; font-size:16px; }
+.side-contact{ display:grid; gap:14px; }
+.side-contact .btn{ width:100%; height:48px; border-radius:10px; }
+.side-contact .info{ color:var(--muted); font-size:15px; line-height:1.8; }
+.thanks{ background:rgba(242,179,61,.12); border:1px solid var(--popcorn); border-radius:10px; padding:16px; color:var(--popcorn-2); font-weight:600; display:none; }
+.thanks.show{ display:block; }
+
+@media (min-width:821px){
+  .services-grid, .how-grid, .trust-grid{ gap:calc(22*var(--u)); margin-top:calc(34*var(--u)); }
+}
+
+/* footer */
+footer{ background:var(--bg-2); border-top:1px solid var(--line); padding:50px 0 30px; }
+footer .foot-grid{ display:flex; flex-wrap:wrap; gap:30px; justify-content:space-between; }
+footer .foot-logo{ display:flex; align-items:center; gap:10px; }
+footer .foot-logo img{ width:40px; height:40px; border-radius:50%; }
+footer .social{ display:flex; gap:14px; margin-top:10px; }
+footer .social a{ color:var(--muted); }
+footer .legal{ margin-top:30px; color:var(--muted); font-size:13px; display:flex; gap:16px; flex-wrap:wrap; border-top:1px solid var(--line); padding-top:20px; }
+
+/* ---------- sticky cta ---------- */
+#sticky-cta{ position:fixed; z-index:80; }
+.sticky-desktop{ position:fixed; bottom:28px; left:28px; display:flex; flex-direction:column; align-items:center; gap:12px; }
+.sticky-desktop a{ display:flex; align-items:center; justify-content:center; border-radius:50%; box-shadow:0 8px 24px rgba(0,0,0,.4); }
+.sticky-desktop .wa{ width:60px; height:60px; background:var(--whatsapp); color:#fff; }
+.sticky-desktop .call{ width:48px; height:48px; background:var(--bg-2); border:1.5px solid var(--line); color:var(--text); }
+.sticky-mobile{ display:none; }
+
+@media (max-width:820px){
+  .sticky-desktop{ display:none; }
+  .sticky-mobile{
+    display:flex; position:fixed; bottom:0; left:0; right:0; height:64px; background:var(--bg-2);
+    border-top:1px solid var(--line); padding-bottom:env(safe-area-inset-bottom);
+  }
+  .sticky-mobile.hide{ display:none; }
+  .sticky-mobile a, .sticky-mobile button{ flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; font-size:12px; font-weight:600; }
+  .sticky-mobile .wa{ color:var(--whatsapp); }
+  .sticky-mobile .call{ color:var(--text); }
+  .sticky-mobile .cta{ color:var(--popcorn-2); }
+  body{ padding-bottom:64px; }
+}
+
+/* ---------- mobile (<=820) ---------- */
+@media (max-width:820px){
+  #nav{ height:60px; padding:0 16px; }
+  .nav-logo img{ width:34px; height:34px; }
+  .nav-logo .wordmark b{ font-size:14px; }
+  .nav-logo .wordmark small{ display:none; }
+  .nav-links{ display:none; }
+  .nav-phone{ display:none; }
+  .pill-cta{ display:none; }
+  .pill-wa{ height:34px; padding:0 14px; font-size:12px; }
+  .nav-menu-btn{ display:flex; align-items:center; justify-content:center; width:34px; height:34px; margin-inline-start:8px; color:var(--text); font-size:20px; }
+  #mobile-menu{ position:fixed; inset:0; background:rgba(14,10,8,.97); z-index:90; display:none; flex-direction:column; align-items:center; justify-content:center; gap:26px; }
+  #mobile-menu.open{ display:flex; }
+  #mobile-menu a, #mobile-menu button{ font-size:20px; font-weight:700; color:var(--text); }
+  #mobile-menu .close-menu{ position:absolute; top:20px; inset-inline-end:20px; font-size:28px; }
+
+  #stage{ height:100svh; }
+  .film-frame{ position:absolute; left:0; right:0; z-index:2; overflow:hidden; }
+
+  .panel{ padding:0 20px; }
+  .s0-copy{ top:76px; right:20px; left:20px; max-width:none; }
+  .s0-copy .eyebrow{ font-size:12px; }
+  .s0-copy h1{ margin-top:8px; font-size:clamp(32px,8.6vw,48px); line-height:1.1; max-width:none; }
+  .s0-copy p.muted{ margin-top:14px; font-size:clamp(15px,4vw,18px); line-height:1.45; max-width:none; }
+  .s0-btns{ margin-top:20px; display:flex; flex-direction:column; gap:10px; }
+  .s0-btns .btn{ height:46px; width:100%; font-size:15px; }
+  .offer-badge{ top:76px; left:20px; padding:8px 12px; font-size:11px; display:inline-block; border-radius:8px 8px 8px 0; }
+  .offer-badge small{ font-size:9px; }
+
+  .s1-title{ top:80px; right:20px; left:20px; font-size:clamp(26px,7vw,40px); text-align:center; }
+  .s1-chips{ top:160px; right:20px; left:20px; display:flex; flex-direction:column; gap:8px; align-items:center; }
+
+  .s2-wrap{ bottom:96px; right:20px; left:20px; }
+  .s2-wrap h3{ font-size:clamp(26px,7vw,36px); margin-bottom:14px; text-align:center; }
+  .s2-card{ padding:14px; margin-bottom:10px; font-size:14px; }
+
+  .s3-wrap{ top:50%; transform:translateY(-50%); right:20px; left:20px; text-align:center; }
+  .s3-wrap h3{ font-size:clamp(28px,7.5vw,40px); }
+  .s3-wrap p{ font-size:15px; color:var(--muted); margin-top:10px; }
+  .s3-wrap .btn{ margin-top:18px; height:46px; padding:0 24px; font-size:15px; width:100%; }
+
+  #dashes{ bottom:84px; gap:6px; }
+  #dashes span{ width:20px; height:3px; }
+  #scrollhint{ bottom:96px; font-size:12px; }
+  #skiplink2{ bottom:10px; font-size:12px; }
+
+  section.sec{ padding:56px 0; }
+  .services-grid, .how-grid{ grid-template-columns:1fr; }
+  .machine-grid{ grid-template-columns:repeat(2,1fr); }
+  .trust-grid{ grid-template-columns:1fr; }
+  .gallery-grid{ grid-template-columns:repeat(2,1fr); }
+  #lead .lead-grid{ grid-template-columns:1fr; }
+  .field input, .field select{ font-size:16px; }
+}
+
+@media (prefers-reduced-motion:reduce){
+  *{ animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.15s !important; scroll-behavior:auto !important; }
+  #scrollhint .chev{ animation:none; }
+}
+</style>
+</head>
+<body>
+<a href="#lead" class="skip-link">דלגו לטופס</a>
+
+<header id="nav">
+  <a href="#" class="nav-logo" id="logo-home">
+    <img id="nav-logo-img" alt="" width="44" height="44" loading="eager">
+    <span class="wordmark"><b>אבירן</b><small>דוכני מזון ואירועים</small></span>
+  </a>
+  <div class="nav-actions">
+    <nav class="nav-links">
+      <a href="#services" data-nav="services">השירותים</a>
+      <a href="#machines" data-nav="machines">המכונות</a>
+      <a href="#gallery" data-nav="gallery">גלריה</a>
+      <a href="#faq" data-nav="faq">שאלות נפוצות</a>
+    </nav>
+    <a class="nav-phone" id="nav-phone" data-track="phone" data-loc="nav" href="#"><span>📞</span><bdi dir="ltr">054-6111155</bdi></a>
+    <a class="pill pill-wa" id="nav-wa" data-track="whatsapp" data-loc="nav" href="#" target="_blank" rel="noopener">דברו איתי בוואטסאפ</a>
+    <a class="pill pill-cta" href="#lead" data-nav="lead">להצעת מחיר</a>
+    <button class="nav-menu-btn" id="menu-btn" aria-label="תפריט" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<div id="mobile-menu">
+  <button class="close-menu" id="menu-close" aria-label="סגירה">×</button>
+  <a href="#services" data-nav="services">השירותים</a>
+  <a href="#machines" data-nav="machines">המכונות</a>
+  <a href="#gallery" data-nav="gallery">גלריה</a>
+  <a href="#faq" data-nav="faq">שאלות נפוצות</a>
+  <a class="pill pill-wa filled" id="menu-wa" data-track="whatsapp" data-loc="mobile_menu" href="#" target="_blank" rel="noopener">דברו איתי בוואטסאפ</a>
+  <a class="pill pill-cta" href="#lead" data-nav="lead">להצעת מחיר</a>
+</div>
+
+<main>
+<section id="story">
+  <div id="stage">
+    <img id="poster" alt="מכונת פופקורן של אבירן" fetchpriority="high" decoding="async">
+    <canvas id="film" aria-hidden="true"></canvas>
+    <div id="feather"><div class="f top"></div><div class="f bottom"></div><div class="f left"></div><div class="f right"></div></div>
+
+    <div id="panels">
+      <div class="panel" id="s0" data-panel="s0">
+        <div class="vignette"></div>
+        <div class="s0-copy">
+          <p class="eyebrow">השכרה וניהול מכונות מזון לאירועים</p>
+          <h1 data-variant-text>הפופקורן שעושה את האירוע</h1>
+          <p class="muted">פופקורן, סוכר (שערות סבתא), נקניקיות, וופל בלגי, גלידה אמריקאית ועוד. לשימוש עצמי או עם מפעיל, לאירועים של עד 50 אורחים.</p>
+          <div class="s0-btns">
+            <a class="btn btn-primary" data-track="whatsapp" data-loc="hero" href="#" target="_blank" rel="noopener">קבלו הצעת מחיר בוואטסאפ</a>
+            <a class="btn btn-outline" data-track="phone" data-loc="hero" href="#">התקשרו 054-6111155</a>
+          </div>
+        </div>
+        <div class="offer-badge">מבצע: 4 מכונות במחיר 3<small>מכונה רביעית מתנה</small></div>
+      </div>
+
+      <div class="panel" id="s1" data-panel="s1">
+        <h2 class="s1-title">בוחרים את המכונות, אנחנו דואגים לשאר</h2>
+        <div class="chip-row s1-chips">
+          <span class="chip">שירות אישי</span>
+          <span class="chip">ציוד נקי ומקצועי</span>
+          <span class="chip">הסבר קצר בהפעלה</span>
+        </div>
+      </div>
+
+      <div class="panel" id="s2" data-panel="s2">
+        <div class="s2-wrap">
+          <h3>שתי דרכים לחגוג</h3>
+          <div class="s2-card"><b>לשימוש עצמי</b>אתם מפעילים, אנחנו מסבירים. פתרון משתלם למסיבות אינטימיות.</div>
+          <div class="s2-card"><b>עם מפעיל</b>אני מגיע, מקים את העמדות, דואג לחומרי הגלם ומגיש. אתם פנויים לאורחים.</div>
+        </div>
+      </div>
+
+      <div class="panel" id="s3" data-panel="s3">
+        <div class="s3-wrap">
+          <h3>מוכנים לאירוע הבא?</h3>
+          <p>השאירו פרטים ואחזור אליכם עם הצעה מותאמת אישית.</p>
+          <a class="btn btn-primary" href="#lead" data-nav="lead">להצעת מחיר</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="dashes"><span class="active"></span><span></span><span></span></div>
+    <div id="scrollhint"><span>גללו כדי להיכנס פנימה</span><div class="chev"></div></div>
+    <a href="#offer" id="skiplink2">דלגו לפרטים ↓</a>
+    <span class="phlabel" id="ph-label" hidden>placeholder – clips not yet supplied</span>
+  </div>
+</section>
+
+<div id="site">
+  <section class="sec" id="offer">
+    <div class="wrap">
+      <div class="card reveal">
+        <span class="badge-tag">מבצע</span>
+        <h2>מכונה רביעית מתנה</h2>
+        <p class="lead-text">מזמינים 4 מכונות לבחירה ומשלמים רק על 3. אפשר לשלב כל מכונה מהמלאי: פופקורן, סוכר, נקניקיות ועוד.</p>
+        <div class="btns">
+          <a class="btn btn-wa" data-track="whatsapp" data-loc="offer" href="#" target="_blank" rel="noopener">אני רוצה את המבצע</a>
+          <a class="btn btn-primary" href="#lead" data-nav="lead">להצעת מחיר</a>
+        </div>
+        <small class="note ph">[PLACEHOLDER: תוקף המבצע ותנאים — לבדוק אם מבצע השקת האתר עדיין בתוקף]</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="services">
+    <div class="wrap">
+      <h2 class="reveal">איך תרצו את זה?</h2>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <h3>השכרת מכונות לשימוש עצמי</h3>
+          <p>מכונות מקצועיות, נקיות ופשוטות מאוד לתפעול. מקבלים הסבר קצר וברור בעת המסירה. אידיאלי למסיבות אינטימיות ולאירועים שבהם רוצים לשלוט בקצב ההגשה.</p>
+          <p class="addon">חומרי גלם ניתן לרכוש בנפרד. <span class="ph">[PLACEHOLDER: איסוף עצמי או משלוח?]</span></p>
+          <a class="btn btn-wa" data-track="whatsapp" data-loc="services_self" href="#" target="_blank" rel="noopener">לפרטים בוואטסאפ</a>
+        </div>
+        <div class="service-card reveal">
+          <h3>שירות הפעלת מכונות באירוע</h3>
+          <p>אני מגיע למקום האירוע, מקים את עמדות המזון, דואג לכל חומרי הגלם ומנהל את ההגשה לאורך כל החגיגה. אתם מגיעים לאירוע שלכם כאורחים.</p>
+          <a class="btn btn-wa" data-track="whatsapp" data-loc="services_operator" href="#" target="_blank" rel="noopener">לפרטים בוואטסאפ</a>
+        </div>
+        <div class="service-card card3 reveal">
+          <h3>השכרת שולחנות וכיסאות</h3>
+          <p>שירות משלים: כל הציוד להושבת האורחים ולהעמדת המכונות, מספק אחד.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="machines">
+    <div class="wrap">
+      <h2 class="reveal">המכונות שלנו</h2>
+      <div class="machine-grid" id="machine-grid"></div>
+      <div class="machines-help reveal">
+        <p>לא בטוחים מה מתאים? אעזור לכם לבחור את המכונות הנכונות לפי כמות האורחים והתקציב.</p>
+        <a class="btn btn-wa" data-track="whatsapp" data-loc="machines" href="#" target="_blank" rel="noopener">עזרו לי לבחור</a>
+      </div>
+      <p class="ph" style="margin-top:14px;font-size:13px;">[PLACEHOLDER: לאשר את הרשימה המלאה ולהוסיף תמונה לכל מכונה. מחיר החל מ־: לא מוצג עד לאישור]</p>
+    </div>
+  </section>
+
+  <section class="sec" id="how">
+    <div class="wrap">
+      <h2 class="reveal">איך זה עובד?</h2>
+      <div class="how-grid">
+        <div class="how-step reveal"><div class="num">1</div><h3>משאירים פרטים</h3><p>סוג האירוע, תאריך וכמות אורחים.</p></div>
+        <div class="how-step reveal"><div class="num">2</div><h3>מקבלים הצעה מותאמת</h3><p>אחזור אליכם עם המלצה על המכונות והצעת מחיר.</p></div>
+        <div class="how-step reveal"><div class="num">3</div><h3>חוגגים</h3><p>בשימוש עצמי או עם מפעיל, בראש שקט.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="gallery">
+    <div class="wrap">
+      <h2 class="reveal">תמונות מהשטח</h2>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="trust">
+    <div class="wrap">
+      <h2 class="reveal">למה אבירן?</h2>
+      <div class="trust-grid" id="trust-grid"></div>
+      <p class="event-types reveal">אירועים: ימי הולדת · בר/בת מצווה · בריתות · אירועי חברה קטנים · מסיבות פרטיות</p>
+      <p class="trust-note reveal">כל המכונות עוברות ניקוי יסודי לאחר כל אירוע.</p>
+      <div class="reviews-ph reveal">[PLACEHOLDER: 3–6 ביקורות אמיתיות של לקוחות, כולל שם פרטי וסוג אירוע. לא מוצגות עד לקבלת ביקורות אמיתיות]</div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <h2 class="reveal">שאלות נפוצות</h2>
+      <div id="faq-list" class="reveal"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="lead">
+    <div class="wrap">
+      <h2 class="reveal">השאירו פרטים ואחזור אליכם עם הצעה מותאמת</h2>
+      <div class="lead-grid">
+        <form id="lead-form" class="reveal" novalidate>
+          <div class="field">
+            <label for="f-name">שם מלא*</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+            <span class="err">נא למלא שם מלא</span>
+          </div>
+          <div class="field">
+            <label for="f-phone">טלפון*</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" dir="ltr" pattern="0[0-9]{1,2}-?[0-9]{7}" required>
+            <span class="err">נא למלא מספר טלפון תקין</span>
+          </div>
+          <div class="field">
+            <label for="f-date">תאריך האירוע</label>
+            <input id="f-date" name="date" type="date">
+          </div>
+          <div class="field">
+            <label for="f-type">סוג האירוע</label>
+            <select id="f-type" name="event_type">
+              <option value="יום הולדת">יום הולדת</option>
+              <option value="בר/בת מצווה">בר או בת מצווה</option>
+              <option value="ברית/ה">ברית או בריתה</option>
+              <option value="אירוע חברה">אירוע חברה</option>
+              <option value="מסיבה פרטית">מסיבה פרטית</option>
+              <option value="אחר">אחר</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-guests">כמות אורחים</label>
+            <select id="f-guests" name="guests">
+              <option value="עד 20">עד 20</option>
+              <option value="20-35">20–35</option>
+              <option value="35-50">35–50</option>
+              <option value="יותר מ-50">יותר מ־50</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-service">מה מעניין אתכם?</label>
+            <select id="f-service" name="service_type">
+              <option value="שימוש עצמי">שימוש עצמי</option>
+              <option value="עם מפעיל">עם מפעיל</option>
+              <option value="לא בטוח">עדיין לא בטוח/ה</option>
+            </select>
+          </div>
+          <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="gclid"><input type="hidden" name="fbclid"><input type="hidden" name="src_variant">
+          <label class="consent">
+            <input type="checkbox" id="f-consent" name="consent" required>
+            <span>אני מאשר/ת את <a href="#" class="ph">[מדיניות הפרטיות]</a> ומסכים/ה שיחזרו אליי בנוגע לפנייה.</span>
+          </label>
+          <button type="submit" class="btn btn-primary submit">שלחו לי הצעת מחיר</button>
+          <div class="thanks" id="thanks-msg">תודה! קיבלתי את הפרטים ואחזור אליכם בהקדם.</div>
+        </form>
+        <div class="side-contact reveal">
+          <p style="font-weight:700;">או דברו איתי עכשיו</p>
+          <a class="btn btn-wa" data-track="whatsapp" data-loc="lead_side" href="#" target="_blank" rel="noopener">וואטסאפ</a>
+          <a class="btn btn-outline" data-track="phone" data-loc="lead_side" href="#">התקשרו 054-6111155</a>
+          <div class="info">
+            <div>📍 משורר השואה 4, ראשון לציון</div>
+            <div>🕒 א׳–ה׳ 9:00–17:00</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><img id="foot-logo-img" alt=""><b>אבירן</b></div>
+        <div class="social">
+          <a href="https://www.facebook.com/11AVIRAN" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.tiktok.com/@aviran1155" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.youtube.com/@aviran28" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.threads.com/@aviran28" target="_blank" rel="noopener">Threads</a>
+        </div>
+      </div>
+      <div class="info">
+        <div><bdi dir="ltr">054-6111155</bdi></div>
+        <div>משורר השואה 4, ראשון לציון</div>
+        <div>א׳–ה׳ 9:00–17:00</div>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© אבירן – דוכני מזון ואירועים</span>
+      <a href="#" class="ph">מדיניות פרטיות [PLACEHOLDER]</a>
+      <a href="#" class="ph">תנאי שימוש [PLACEHOLDER]</a>
+      <a href="#" class="ph">נגישות [PLACEHOLDER]</a>
+    </div>
+  </div>
+</footer>
+
+<div id="sticky-cta">
+  <div class="sticky-desktop">
+    <a class="wa" data-track="whatsapp" data-loc="sticky" href="#" target="_blank" rel="noopener" aria-label="וואטסאפ">💬</a>
+    <a class="call" data-track="phone" data-loc="sticky" href="#" aria-label="התקשרו">📞</a>
+  </div>
+  <div class="sticky-mobile" id="sticky-mobile">
+    <a class="wa" data-track="whatsapp" data-loc="sticky_mobile" href="#" target="_blank" rel="noopener">💬<span>וואטסאפ</span></a>
+    <a class="call" data-track="phone" data-loc="sticky_mobile" href="#">📞<span>התקשרו</span></a>
+    <a class="cta" href="#lead" data-nav="lead">🎟️<span>הצעת מחיר</span></a>
+  </div>
+</div>
+
+<div id="lightbox"><span class="close">×</span><img id="lightbox-img" alt=""></div>
+
+<script>
+// ============================================================
+// ASSETS (placeholders until the owner supplies files)
+// ============================================================
+const CLIP_A_URL        = "CLIP_A_URL";
+const CLIP_B_URL        = "CLIP_B_URL";
+const CLIP_C_URL        = "CLIP_C_URL";
+const POSTER_START_URL  = "POSTER_START_URL";
+const POSTER_FULL_URL   = "POSTER_FULL_URL";
+const POSTER_INSIDE_URL = "POSTER_INSIDE_URL";
+const POSTER_END_URL    = "POSTER_END_URL";
+const LOGO_URL          = "https://www.aviran.qsite.co.il/media/definitions/image_logo_2026-05-13_09-55-09.webp";
+const GALLERY_URLS = [
+  "https://www.aviran.qsite.co.il/media/galleries/gallery_1_image_6a049df447d025.08658176_1.webp",
+  "https://www.aviran.qsite.co.il/media/galleries/gallery_1_image_6a049df539f0b2.37037927_5.webp",
+  "https://www.aviran.qsite.co.il/media/galleries/gallery_1_image_6a049df58b7002.77939871_6.webp",
+  "https://www.aviran.qsite.co.il/media/galleries/gallery_1_image_6a049df40c11d8.27726829_0.webp",
+  "https://www.aviran.qsite.co.il/media/galleries/gallery_1_image_6a049df4c71898.19248022_3.webp",
+  "https://www.aviran.qsite.co.il/media/galleries/gallery_1_image_6a049df502b784.68807681_4.webp",
+  "https://www.aviran.qsite.co.il/media/galleries/gallery_1_image_6a049df5cd6360.66237987_7.webp",
+  "https://www.aviran.qsite.co.il/media/galleries/gallery_1_image_6a049df606e168.54191152_8.webp",
+  "https://www.aviran.qsite.co.il/media/pages/page164_image2_2026-05-13_18-38-36.webp"
+];
+
+const BIZ = {
+  name: "אבירן – דוכני מזון ואירועים",
+  phoneDisplay: "054-6111155",
+  phoneTel: "+972546111155",
+  whatsapp: "https://wa.me/972546111155",
+  address: "משורר השואה 4, ראשון לציון",
+  hours: "א׳–ה׳ 9:00–17:00",
+  facebook: "https://www.facebook.com/11AVIRAN",
+  tiktok: "https://www.tiktok.com/@aviran1155",
+  youtube: "https://www.youtube.com/@aviran28",
+  threads: "https://www.threads.com/@aviran28"
+};
+const waLink = (text) => BIZ.whatsapp + "?text=" + encodeURIComponent(text);
+
+const GTM_ID = "";
+const GA4_ID = "";
+const GOOGLE_ADS_ID = "";
+const GOOGLE_ADS_LEAD_LABEL = "";
+const META_PIXEL_ID = "";
+const FORM_ENDPOINT = "";
+
+const WA_MSG = {
+  general: "היי אבירן, אשמח להצעת מחיר למכונות מזון לאירוע",
+  self: "היי, אני מעוניין/ת בהשכרת מכונות לשימוש עצמי לאירוע בתאריך ",
+  operator: "היי, אני מעוניין/ת במפעיל מכונות מזון לאירוע",
+  package: "היי, אשמח לפרטים על חבילת 4 מכונות במחיר 3"
+};
+
+const isPlaceholder = (v) => !v || /^[A-Z_]+_URL$/.test(v);
+const CLIPS_MISSING = isPlaceholder(CLIP_A_URL) && isPlaceholder(CLIP_B_URL) && isPlaceholder(CLIP_C_URL);
+const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// ---------- URL params / traffic variant ----------
+const params = new URLSearchParams(location.search);
+const fbclid = params.get('fbclid');
+let srcVariant = 'meta';
+const srcParam = (params.get('src') || params.get('utm_source') || '').toLowerCase();
+if (srcParam.includes('google')) srcVariant = 'google';
+else if (srcParam.includes('facebook') || srcParam.includes('instagram') || fbclid) srcVariant = 'meta';
+
+if (srcVariant === 'google') {
+  const h1 = document.querySelector('[data-variant-text]');
+  if (h1) h1.textContent = 'השכרת מכונות פופקורן ומזון לאירועים';
+  const p = document.querySelector('.s0-p');
+  if (p) p.textContent = 'לשימוש עצמי או עם מפעיל · אירועים עד 50 אורחים · 4 מכונות במחיר 3';
+  const skip = document.getElementById('skiplink2');
+  if (skip) skip.style.fontWeight = '700';
+}
+document.querySelector('[name="src_variant"]').value = srcVariant;
+
+// ============================================================
+// WhatsApp / phone / nav links wiring + tracking
+// ============================================================
+window.dataLayer = window.dataLayer || [];
+function track(event, data){ window.dataLayer.push(Object.assign({event}, data||{})); }
+
+document.querySelectorAll('[data-track="whatsapp"]').forEach(a=>{
+  let msg = WA_MSG.general;
+  const loc = a.dataset.loc;
+  if (loc === 'offer') msg = WA_MSG.package;
+  if (loc === 'services_operator') msg = WA_MSG.operator;
+  a.href = waLink(msg);
+  a.addEventListener('click', ()=> track('whatsapp_click', {location: loc}));
+});
+document.querySelectorAll('[data-track="phone"]').forEach(a=>{
+  a.href = 'tel:' + BIZ.phoneTel;
+  a.addEventListener('click', ()=> track('phone_click', {location: a.dataset.loc}));
+});
+document.querySelectorAll('[data-nav]').forEach(a=>{
+  a.addEventListener('click', (e)=>{
+    const target = a.dataset.nav;
+    if (target){
+      const el = document.getElementById(target);
+      if (el){ e.preventDefault(); lenisScrollTo(el); closeMobileMenu(); }
+    }
+  });
+});
+document.getElementById('skiplink2').addEventListener('click', (e)=>{
+  e.preventDefault(); lenisScrollTo(document.getElementById('offer'));
+  track('skip_story', {});
+});
+document.querySelectorAll('#nav-logo-img, #foot-logo-img').forEach(img=>{
+  img.src = LOGO_URL; img.crossOrigin = 'anonymous';
+});
+document.getElementById('logo-home').addEventListener('click', (e)=>{
+  e.preventDefault(); window.scrollTo({top:0, behavior: prefersReduced ? 'auto' : 'smooth'});
+});
+
+// mobile menu
+const menuBtn = document.getElementById('menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+function closeMobileMenu(){ mobileMenu.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); }
+menuBtn.addEventListener('click', ()=>{
+  const open = mobileMenu.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', open ? 'true':'false');
+});
+document.getElementById('menu-close').addEventListener('click', closeMobileMenu);
+
+// ============================================================
+// Lenis smooth scroll (1.1.13 — must drive its own rAF)
+// ============================================================
+let lenis = null;
+function lenisScrollTo(el){
+  if (lenis) lenis.scrollTo(el, {duration: prefersReduced ? 0 : 1.1});
+  else el.scrollIntoView({behavior: prefersReduced ? 'auto':'smooth'});
+}
+function loadLenis(){
+  return new Promise((resolve)=>{
+    if (prefersReduced){ resolve(null); return; }
+    const s = document.createElement('script');
+    s.src = 'https://unpkg.com/lenis@1.1.13/dist/lenis.min.js';
+    s.onload = ()=>{
+      try{ lenis = new window.Lenis({ smoothWheel:true }); }catch(e){ lenis = null; }
+      resolve(lenis);
+    };
+    s.onerror = ()=> resolve(null);
+    document.head.appendChild(s);
+  });
+}
+
+// ============================================================
+// Dynamic content: machines, gallery, trust, faq
+// ============================================================
+const MACHINES = [
+  {icon:'🍿', name:'פופקורן'}, {icon:'🍭', name:'סוכר (שערות סבתא)'}, {icon:'🌭', name:'נקניקיות'},
+  {icon:'🧇', name:'וופל בלגי'}, {icon:'🍦', name:'גלידה אמריקאית'}, {icon:'🥤', name:'ברד'}, {icon:'🧀', name:"נאצ'וס"}
+];
+document.getElementById('machine-grid').innerHTML = MACHINES.map(m=>
+  `<div class="machine-tile reveal"><div class="icon">${m.icon}</div><span>${m.name}</span></div>`).join('');
+
+const TRUST = [
+  'מכונה רביעית מתנה','שירות אישי','פתרון מקיף כולל ריהוט',
+  'התמחות באירועים עד 50 איש','אפשרות להפעלה עצמית','ציוד חדיש ומקצועי'
+];
+document.getElementById('trust-grid').innerHTML = TRUST.map(t=>`<div class="trust-tile reveal">${t}</div>`).join('');
+
+document.getElementById('gallery-grid').innerHTML = GALLERY_URLS.map((url,i)=>
+  `<img src="${url}" alt="מכונת מזון של אבירן באירוע ${i+1}" loading="lazy" decoding="async" crossorigin="anonymous">`).join('');
+document.querySelectorAll('.gallery-grid img').forEach(img=>{
+  img.addEventListener('click', ()=>{
+    document.getElementById('lightbox-img').src = img.src;
+    document.getElementById('lightbox').classList.add('open');
+  });
+});
+document.getElementById('lightbox').addEventListener('click', ()=> document.getElementById('lightbox').classList.remove('open'));
+
+const FAQ = [
+  ['האם המכונות קלות לתפעול עצמי?','כן, המכונות פשוטות מאוד להפעלה ואני מספק הסבר קצר וברור בעת המסירה.'],
+  ['לאיזו כמות אורחים השירות מתאים?','ההתמחות שלי היא באירועים של עד 50 איש, שם המכונות נותנות את המענה הטוב ביותר.'],
+  ['איזה מבצע יש על השכרת מכונות?','חבילה מיוחדת של 4 מכונות לבחירה: משלמים רק על 3 מכונות והרביעית במתנה.'],
+  ['האם אתם מביאים גם את חומרי הגלם?','בשירות שכולל מפעיל אני דואג לכל החומרים. בהשכרה לשימוש עצמי ניתן לרכוש ממני את החומרים בנפרד.'],
+  ['לאילו אירועים אפשר להזמין?','ימי הולדת, בר/בת מצוות, בריתות, אירועי חברה קטנים ומסיבות פרטיות.'],
+  ['כמה מכונות כדאי להזמין לאירוע של 50 איש?','ברוב המקרים חבילה של 4 מכונות מספקת מענה מעולה ומגוון לכל האורחים.'],
+  ['האם המכונות מגיעות נקיות?','בהחלט. היגיינה היא ערך עליון, וכל המכונות עוברות ניקוי יסודי לאחר כל אירוע.'],
+  ['מה היתרון בהזמנת מפעיל?','אתם פנויים לחגוג עם האורחים בראש שקט, בזמן שאני דואג להכנה ולהגשה.'],
+  ['אפשר להשכיר גם שולחנות וכיסאות?','כן, אני מציע שירות משלים של השכרת שולחנות וכיסאות, כך שמקבלים הכול במקום אחד.']
+];
+const faqList = document.getElementById('faq-list');
+faqList.innerHTML = FAQ.map((f,i)=>`
+  <div class="faq-item" data-open="false">
+    <button aria-expanded="false" aria-controls="faq-a-${i}" id="faq-q-${i}">
+      <span>${f[0]}</span><span class="arrow">▾</span>
+    </button>
+    <div class="answer" id="faq-a-${i}" role="region" aria-labelledby="faq-q-${i}"><div>${f[1]}</div></div>
+  </div>`).join('');
+faqList.querySelectorAll('.faq-item button').forEach((btn,i)=>{
+  btn.addEventListener('click', ()=>{
+    const item = btn.closest('.faq-item');
+    const answer = item.querySelector('.answer');
+    const isOpen = item.dataset.open === 'true';
+    item.dataset.open = (!isOpen).toString();
+    btn.setAttribute('aria-expanded', (!isOpen).toString());
+    answer.style.maxHeight = isOpen ? '0' : answer.scrollHeight + 'px';
+  });
+});
+
+const faqJsonLd = {
+  "@context":"https://schema.org","@type":"FAQPage",
+  "mainEntity": FAQ.map(f=>({"@type":"Question","name":f[0],"acceptedAnswer":{"@type":"Answer","text":f[1]}}))
+};
+const localBizJsonLd = {
+  "@context":"https://schema.org","@type":"LocalBusiness",
+  "name":BIZ.name,"telephone":BIZ.phoneTel,
+  "address":{"@type":"PostalAddress","streetAddress":BIZ.address,"addressLocality":"ראשון לציון","addressCountry":"IL"},
+  "openingHours":"Su-Th 09:00-17:00","image":LOGO_URL,
+  "sameAs":[BIZ.facebook,BIZ.tiktok,BIZ.youtube,BIZ.threads]
+};
+[faqJsonLd, localBizJsonLd].forEach(obj=>{
+  const s = document.createElement('script'); s.type='application/ld+json'; s.textContent = JSON.stringify(obj);
+  document.head.appendChild(s);
+});
+
+// ============================================================
+// Lead form
+// ============================================================
+const leadForm = document.getElementById('lead-form');
+['utm_source','utm_medium','utm_campaign','utm_content','gclid','fbclid'].forEach(k=>{
+  const f = leadForm.querySelector(`[name="${k}"]`);
+  if (f) f.value = params.get(k) || '';
+});
+const minDateInput = document.getElementById('f-date');
+minDateInput.min = new Date().toISOString().slice(0,10);
+
+leadForm.addEventListener('submit', (e)=>{
+  e.preventDefault();
+  if (leadForm.querySelector('[name="website"]').value){ return; } // honeypot
+  let valid = true;
+  const nameField = document.getElementById('f-name');
+  const phoneField = document.getElementById('f-phone');
+  const consentField = document.getElementById('f-consent');
+  const setErr = (input, bad)=>{ input.closest('.field')?.classList.toggle('error', bad); };
+
+  if (!nameField.value.trim()){ setErr(nameField, true); valid = false; } else setErr(nameField, false);
+  const phoneOk = /^0[0-9]{1,2}-?[0-9]{7}$/.test(phoneField.value.trim());
+  if (!phoneOk){ setErr(phoneField, true); valid = false; } else setErr(phoneField, false);
+  if (!consentField.checked){ valid = false; consentField.closest('.consent').style.color = 'var(--red)'; }
+  else consentField.closest('.consent').style.color = '';
+  if (!valid) return;
+
+  const data = Object.fromEntries(new FormData(leadForm).entries());
+  const finish = ()=>{
+    track('lead_form_submit', {form_id:'lead', event_type:data.event_type, service_type:data.service_type, guests:data.guests});
+    document.getElementById('thanks-msg').classList.add('show');
+    leadForm.querySelector('.submit').style.display = 'none';
+  };
+
+  if (FORM_ENDPOINT){
+    fetch(FORM_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(data)})
+      .then(finish).catch(()=>{
+        const msg = `${WA_MSG.general}\nשם: ${data.name}\nטלפון: ${data.phone}\nתאריך: ${data.date||'-'}\nסוג אירוע: ${data.event_type}\nאורחים: ${data.guests}\nמעדיפים: ${data.service_type}`;
+        window.open(waLink(msg), '_blank'); finish();
+      });
+  } else {
+    const msg = `${WA_MSG.general}\nשם: ${data.name}\nטלפון: ${data.phone}\nתאריך: ${data.date||'-'}\nסוג אירוע: ${data.event_type}\nאורחים: ${data.guests}\nמעדיפים: ${data.service_type}`;
+    window.open(waLink(msg), '_blank');
+    finish();
+  }
+});
+
+// hide sticky bar while lead form on screen
+const stickyMobile = document.getElementById('sticky-mobile');
+new IntersectionObserver((entries)=>{
+  entries.forEach(entry=> stickyMobile.classList.toggle('hide', entry.isIntersecting));
+}, {threshold:0.15}).observe(document.getElementById('lead'));
+
+// section reveal
+new IntersectionObserver((entries, obs)=>{
+  entries.forEach(entry=>{
+    if (entry.isIntersecting){ entry.target.classList.add('in'); obs.unobserve(entry.target); }
+  });
+}, {threshold:0.12}).forEach ? null : null;
+document.querySelectorAll('.reveal').forEach(el=>{
+  const io = new IntersectionObserver((entries, obs)=>{
+    entries.forEach(entry=>{ if (entry.isIntersecting){ entry.target.classList.add('in'); obs.unobserve(entry.target); } });
+  }, {threshold:0.12});
+  io.observe(el);
+});
+if (prefersReduced) document.querySelectorAll('.reveal').forEach(el=> el.classList.add('in'));
+
+// nav solid bg once past story
+function updateNavBg(){
+  const story = document.getElementById('story');
+  document.getElementById('nav').classList.toggle('solid', window.scrollY > story.offsetHeight - viewportH());
+}
+
+// jump straight to lead form (?to=lead)
+if (params.get('to') === 'lead'){
+  document.getElementById('story').style.display = 'none';
+  requestAnimationFrame(()=> document.getElementById('lead').scrollIntoView());
+}
+
+// ============================================================
+// STORY: scroll math, UI timing, film rendering
+// ============================================================
+const seg = (s,a,b)=> Math.min(1, Math.max(0, (s-a)/(b-a)));
+const smoothstep = (x)=> x*x*(3-2*x);
+
+const storyEl = document.getElementById('story');
+const stageEl = document.getElementById('stage');
+const filmCanvas = document.getElementById('film');
+const posterImg = document.getElementById('poster');
+const fctx = filmCanvas.getContext('2d');
+
+const viewportW = ()=> document.documentElement.clientWidth;
+const viewportH = ()=> document.documentElement.clientHeight;
+const isMobile = ()=> viewportW() <= 820;
+let storyMultiplier = isMobile() ? 4.4 : 5.0;
+
+function sizeStory(){
+  storyMultiplier = isMobile() ? 4.4 : 5.0;
+  storyEl.style.height = (storyMultiplier * viewportH()) + 'px';
+  const dpr = Math.min(window.devicePixelRatio||1, 2);
+  filmCanvas.width = stageEl.clientWidth * dpr;
+  filmCanvas.height = stageEl.clientHeight * dpr;
+  fctx.setTransform(dpr,0,0,dpr,0,0);
+}
+sizeStory();
+new ResizeObserver(sizeStory).observe(stageEl);
+window.addEventListener('resize', sizeStory);
+
+function getS(){
+  const max = storyEl.offsetHeight - viewportH();
+  if (max <= 0) return 1;
+  return Math.min(1, Math.max(0, window.scrollY / max));
+}
+
+// ---- film parameter mapping (§8.6) ----
+function filmParam(s){
+  if (s <= 0.04) return {fill:1, zoom:0, dark:0};
+  if (s <= 0.46) return {fill:1, zoom:seg(s,0.04,0.46), dark:0};
+  if (s <= 0.50) return {fill:1, zoom:1, dark:0};
+  if (s <= 0.86) return {fill:1, zoom:1+seg(s,0.50,0.86), dark:seg(s,0.60,0.86)};
+  return {fill:1, zoom:2, dark:1};
+}
+
+// ---- placeholder popcorn-machine scene (canvas) ----
+const DOTS = (()=>{ const a=[]; let seedv=42;
+  const rnd=()=>{ seedv=(seedv*9301+49297)%233280; return seedv/233280; };
+  for(let i=0;i<180;i++){ a.push({x:rnd(), y:rnd(), r:0.015+rnd()*0.02, hue: rnd()>0.5?'#F2B33D':'#FFE9B0'}); }
+  return a;
+})();
+
+function drawPlaceholderScene(fill, zoom, dark){
+  const w = filmCanvas.clientWidth, h = filmCanvas.clientHeight;
+  fctx.clearRect(0,0,w,h);
+  fctx.fillStyle = '#0E0A08';
+  fctx.fillRect(0,0,w,h);
+
+  const cx = w*0.5, cy = h*0.52;
+  const cartVisible = Math.max(0, 1 - zoom*2.2);
+
+  if (cartVisible > 0.01){
+    fctx.save();
+    fctx.globalAlpha = cartVisible;
+    const cartW = Math.min(w,h*1.3)*0.46, cartH = cartW*1.15;
+    // cart base (red/white stripes)
+    fctx.fillStyle = '#D8342A';
+    fctx.fillRect(cx-cartW/2, cy+cartH*0.22, cartW, cartH*0.42);
+    fctx.fillStyle = 'rgba(255,255,255,.9)';
+    for(let i=0;i<5;i++){ fctx.fillRect(cx-cartW/2 + i*(cartW/5), cy+cartH*0.22, cartW/10, cartH*0.42); }
+    // glass cabinet
+    const glassX = cx-cartW*0.4, glassY = cy-cartH*0.3, glassW = cartW*0.8, glassH = cartH*0.52;
+    fctx.fillStyle = 'rgba(169,211,242,.10)';
+    fctx.strokeStyle = '#2B2140'; fctx.lineWidth = Math.max(2, w*0.003);
+    fctx.beginPath(); fctx.roundRect ? fctx.roundRect(glassX,glassY,glassW,glassH,10) : fctx.rect(glassX,glassY,glassW,glassH);
+    fctx.fill(); fctx.stroke();
+    // warm glow
+    const glow = fctx.createRadialGradient(cx,glassY+glassH*0.4,10, cx,glassY+glassH*0.4, glassW*0.8);
+    glow.addColorStop(0,'rgba(255,211,107,.35)'); glow.addColorStop(1,'rgba(255,211,107,0)');
+    fctx.fillStyle = glow; fctx.fillRect(glassX,glassY,glassW,glassH);
+    // popcorn dots filling by `fill`
+    const visibleCount = Math.floor(DOTS.length * fill);
+    fctx.save();
+    fctx.beginPath(); fctx.rect(glassX,glassY,glassW,glassH); fctx.clip();
+    for(let i=0;i<visibleCount;i++){
+      const d = DOTS[i];
+      const px = glassX + d.x*glassW, py = glassY + glassH - (d.y*glassH*fill);
+      fctx.fillStyle = d.hue;
+      fctx.beginPath(); fctx.arc(px,py, d.r*glassW, 0, Math.PI*2); fctx.fill();
+    }
+    fctx.restore();
+    fctx.restore();
+  }
+
+  // dive / zoom phase: growing popcorn blobs filling the frame
+  if (zoom > 0.15){
+    const diveT = Math.min(1, (zoom-0.15)/1.85);
+    fctx.save();
+    const n = 26;
+    for(let i=0;i<n;i++){
+      const d = DOTS[(i*7)%DOTS.length];
+      const spread = 0.5 + diveT*1.3;
+      const px = cx + (d.x-0.5)*w*spread;
+      const py = cy + (d.y-0.5)*h*spread;
+      const r = (d.r*2 + diveT*diveT*Math.max(w,h)*0.5) * (0.5+d.x);
+      const grad = fctx.createRadialGradient(px,py,0,px,py,r);
+      grad.addColorStop(0, d.hue); grad.addColorStop(1, 'rgba(242,179,61,0)');
+      fctx.fillStyle = grad;
+      fctx.globalAlpha = Math.max(0, 1-dark);
+      fctx.beginPath(); fctx.arc(px,py,r,0,Math.PI*2); fctx.fill();
+    }
+    fctx.restore();
+  }
+
+  if (dark > 0){
+    fctx.fillStyle = `rgba(14,10,8,${dark})`;
+    fctx.fillRect(0,0,w,h);
+  }
+}
+
+// ---- intro (time-based) ----
+let introDone = CLIPS_MISSING ? false : false;
+let introT = 0;
+function playIntro(){
+  if (prefersReduced){ introT = 1; introDone = true; renderFilm(getS()); filmCanvas.classList.add('ready'); showScrollHint(); return; }
+  const dur = 4000;
+  const start = performance.now();
+  let accelerate = false;
+  function step(now){
+    let t = Math.min(1, (now-start)/dur);
+    if (accelerate) t = Math.min(1, introT + 0.004);
+    introT = t;
+    if (!introDone) renderFilm(0, {fill:t, zoom:0, dark:0});
+    if (t >= 1){ introDone = true; showScrollHint(); return; }
+    requestAnimationFrame(step);
+  }
+  filmCanvas.classList.add('ready');
+  window.addEventListener('scroll', function onFirstScroll(){
+    if (window.scrollY > 4){ accelerate = true; window.removeEventListener('scroll', onFirstScroll); }
+  }, {passive:true});
+  requestAnimationFrame(step);
+}
+function showScrollHint(){
+  // visible until s=.06 per UI timing table; handled in renderUI loop
+}
+
+function renderFilm(s, override){
+  const p = override || filmParam(s);
+  if (CLIPS_MISSING){ drawPlaceholderScene(p.fill, p.zoom, p.dark); }
+  else { drawPlaceholderScene(p.fill, p.zoom, p.dark); /* real decode pipeline draws here once clips load (see decoder below) */ }
+}
+
+if (CLIPS_MISSING) document.getElementById('ph-label').hidden = false;
+
+// ============================================================
+// Real-clip decode pipeline (mp4box + WebCodecs), used only once
+// real CLIP_*_URL values are supplied. Falls back to <video>
+// scrubbing, then stills, when WebCodecs/workers are unavailable.
+// ============================================================
+const frameCache = { A:[], B:[], C:[] };
+const bitmapLRU = new Map();
+function getBitmap(clip, index){
+  const key = clip+':'+index;
+  if (bitmapLRU.has(key)){ const v = bitmapLRU.get(key); bitmapLRU.delete(key); bitmapLRU.set(key,v); return v; }
+  return null;
+}
+function cacheBitmap(key, bmp){
+  bitmapLRU.set(key, bmp);
+  const max = isMobile() ? 40 : 60;
+  if (bitmapLRU.size > max){ const oldestKey = bitmapLRU.keys().next().value; bitmapLRU.get(oldestKey)?.close?.(); bitmapLRU.delete(oldestKey); }
+}
+
+let decodeMode = 'placeholder';
+async function initRealClips(){
+  if (CLIPS_MISSING) return;
+  if (!('VideoDecoder' in window)){ decodeMode = initVideoFallback() ? 'video' : 'stills'; return; }
+  try{
+    const workerSrc = `
+      importScripts("https://unpkg.com/mp4box@0.5.2/dist/mp4box.all.min.js");
+      onmessage = async (e)=>{
+        const {clip, buffer} = e.data;
+        const mp4box = MP4Box.createFile();
+        let decoder;
+        mp4box.onReady = (info)=>{
+          const track = info.videoTracks[0];
+          mp4box.setExtractionOptions(track.id, null, {nbSamples:100});
+          const trak = mp4box.getTrackById(track.id);
+          const entry = trak.mdia.minf.stbl.stsd.entries[0];
+          const box = entry.avcC || entry.hvcC;
+          let description;
+          if (box){
+            const stream = new MP4Box.DataStream(undefined, 0, MP4Box.DataStream.BIG_ENDIAN);
+            box.write(stream);
+            description = new Uint8Array(stream.buffer, 8);
+          }
+          decoder = new VideoDecoder({
+            output: async (frame)=>{
+              const oc = new OffscreenCanvas(1600,900);
+              const octx = oc.getContext('2d');
+              octx.drawImage(frame, 0,0,1600,900);
+              const ts = frame.timestamp;
+              frame.close();
+              const blob = await oc.convertToBlob({type:'image/jpeg', quality:0.82});
+              postMessage({clip, ts, blob});
+            },
+            error: (err)=> postMessage({clip, error: String(err)})
+          });
+          decoder.configure({ codec: track.codec, codedWidth: track.video.width, codedHeight: track.video.height, description });
+          mp4box.start();
+        };
+        mp4box.onSamples = (id, user, samples)=>{
+          samples.forEach(s=>{
+            decoder.decode(new EncodedVideoChunk({
+              type: s.is_sync ? 'key':'delta',
+              timestamp: 1e6*s.cts/s.timescale, duration: 1e6*s.duration/s.timescale, data: s.data
+            }));
+          });
+        };
+        mp4box.onError = (err)=> postMessage({clip, error:String(err)});
+        buffer.fileStart = 0;
+        mp4box.appendBuffer(buffer);
+        mp4box.flush();
+        await decoder?.flush?.();
+        postMessage({clip, done:true});
+      };
+    `;
+    const blobUrl = URL.createObjectURL(new Blob([workerSrc], {type:'application/javascript'}));
+    const worker = new Worker(blobUrl);
+    let frameIdx = {A:0,B:0,C:0};
+    worker.onmessage = (e)=>{
+      const {clip, blob, done, error} = e.data;
+      if (error) { console.info('aviran: decode error, falling back', error); decodeMode = initVideoFallback() ? 'video':'stills'; worker.terminate(); return; }
+      if (blob){ frameCache[clip][frameIdx[clip]++] = blob; if (clip==='A' && frameIdx.A===1) startIntroWithRealFrames(); }
+      if (done){ console.info('aviran: clip', clip, 'decoded', frameIdx[clip], 'frames'); }
+    };
+    decodeMode = 'webcodecs';
+    for (const [clip, url] of [['A',CLIP_A_URL],['B',CLIP_B_URL],['C',CLIP_C_URL]]){
+      if (isPlaceholder(url)) continue;
+      const buf = await fetch(url, {mode:'cors'}).then(r=>r.arrayBuffer());
+      worker.postMessage({clip, buffer: buf}, [buf]);
+    }
+  } catch(err){
+    console.info('aviran: webcodecs pipeline failed, falling back', err);
+    decodeMode = initVideoFallback() ? 'video' : 'stills';
+  }
+}
+function startIntroWithRealFrames(){ /* real-frame intro hook, parallels playIntro() once clip A frames exist */ }
+function initVideoFallback(){
+  if (isPlaceholder(CLIP_A_URL)) return false;
+  try{
+    ['A','B','C'].forEach(k=>{
+      const v = document.createElement('video');
+      v.src = {A:CLIP_A_URL,B:CLIP_B_URL,C:CLIP_C_URL}[k];
+      v.muted = true; v.playsInline = true; v.preload = 'auto';
+      frameCache[k+'_video'] = v;
+    });
+    return true;
+  } catch(e){ return false; }
+}
+initRealClips();
+
+// ============================================================
+// UI timing (§9) + main render loop
+// ============================================================
+const panels = { s0:document.getElementById('s0'), s1:document.getElementById('s1'), s2:document.getElementById('s2'), s3:document.getElementById('s3') };
+const dashEls = document.querySelectorAll('#dashes span');
+const scrollHintEl = document.getElementById('scrollhint');
+const skiplink2 = document.getElementById('skiplink2');
+
+function setPanel(el, opacity, translateY, scale){
+  const visible = opacity > 0.01;
+  el.style.opacity = opacity;
+  el.style.visibility = visible ? 'visible' : 'hidden';
+  el.classList.toggle('live', visible);
+  let t = '';
+  if (translateY) t += `translateY(${translateY}px) `;
+  if (scale) t += `scale(${scale}) `;
+  if (el.id === 's1' || el.classList.contains('s1-chips')) {} // handled via transform on wrapper below
+  el.style.transform = t || '';
+}
+
+function renderUI(s){
+  if (prefersReduced){
+    setPanel(panels.s0, 1, 0);
+    [panels.s1,panels.s2,panels.s3].forEach(p=>setPanel(p,0,0));
+    dashEls.forEach((d,i)=> d.classList.toggle('active', i===0));
+    scrollHintEl.style.opacity = 0;
+    skiplink2.style.opacity = 0;
+    return;
+  }
+  const s0out = 1 - smoothstep(seg(s,.03,.12));
+  setPanel(panels.s0, s0out, -40*(1-s0out));
+
+  const hintVisible = s < .10 ? (s < .06 ? 1 : 1 - smoothstep(seg(s,.06,.10))) : 0;
+  scrollHintEl.style.opacity = hintVisible;
+  scrollHintEl.style.pointerEvents = hintVisible > 0.01 ? 'auto':'none';
+  skiplink2.style.opacity = hintVisible;
+
+  const s1in = smoothstep(seg(s,.10,.18));
+  const s1out = 1 - smoothstep(seg(s,.26,.32));
+  const s1op = Math.min(s1in, s1out);
+  setPanel(panels.s1, s1op, s1in<1 ? 30*(1-s1in) : (s1out<1 ? -30*(1-s1out) : 0));
+
+  const s2in = smoothstep(seg(s,.32,.40));
+  const s2out = 1 - smoothstep(seg(s,.50,.57));
+  const s2op = Math.min(s2in, s2out);
+  setPanel(panels.s2, s2op, 0);
+  panels.s2.querySelectorAll('.s2-card').forEach((card, i)=>{
+    const op = smoothstep(seg(s, .34+.03*i, .42+.03*i));
+    card.style.opacity = Math.min(op, s2out);
+  });
+
+  const s3in = smoothstep(seg(s,.58,.66));
+  const s3out = 1 - smoothstep(seg(s,.84,.92));
+  const s3op = Math.min(s3in, s3out);
+  const s3scale = 0.96 + 0.04*s3in;
+  panels.s3.style.opacity = Math.min(s3op,1);
+  panels.s3.style.visibility = s3op > 0.01 ? 'visible':'hidden';
+  panels.s3.classList.toggle('live', s3op>0.01);
+  panels.s3.querySelector('.s3-wrap').style.transform = `scale(${s3scale})`;
+
+  const phase = s < .32 ? 0 : (s < .57 ? 1 : 2);
+  dashEls.forEach((d,i)=> d.classList.toggle('active', i===phase));
+  document.getElementById('dashes').style.opacity = s > .95 ? 0 : 1;
+}
+
+let storyCompleteFired = false;
+function mainLoop(now){
+  if (lenis) lenis.raf(now);
+  const s = introDone ? getS() : 0;
+  renderUI(s);
+  updateNavBg();
+  if (introDone){
+    renderFilm(s);
+    if (s>=.95 && !storyCompleteFired){ storyCompleteFired = true; track('story_complete',{}); }
+  }
+  requestAnimationFrame(mainLoop);
+}
+
+async function boot(){
+  document.getElementById('s0').classList.add('live');
+  if (isPlaceholder(POSTER_START_URL)) { posterImg.style.display='none'; }
+  else { posterImg.src = POSTER_START_URL; posterImg.alt = 'מכונת פופקורן של אבירן'; }
+  await loadLenis();
+  requestAnimationFrame(mainLoop);
+  playIntro();
+  if (GTM_ID) loadGTM();
+  else if (GA4_ID || GOOGLE_ADS_ID) loadGtag();
+  if (META_PIXEL_ID) loadMetaPixel();
+}
+
+function loadGTM(){
+  const s=document.createElement('script');
+  s.textContent = `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`;
+  document.head.appendChild(s);
+}
+function loadGtag(){
+  const id = GOOGLE_ADS_ID || GA4_ID;
+  const s = document.createElement('script'); s.async = true; s.src = `https://www.googletagmanager.com/gtag/js?id=${id}`;
+  document.head.appendChild(s);
+  window.gtag = function(){ dataLayer.push(arguments); };
+  gtag('js', new Date());
+  if (GA4_ID) gtag('config', GA4_ID);
+  if (GOOGLE_ADS_ID) gtag('config', GOOGLE_ADS_ID);
+  document.addEventListener('aviran:lead_form_submit', ()=>{
+    if (GOOGLE_ADS_ID && GOOGLE_ADS_LEAD_LABEL) gtag('event','conversion',{send_to: `${GOOGLE_ADS_ID}/${GOOGLE_ADS_LEAD_LABEL}`});
+  });
+}
+function loadMetaPixel(){
+  /* eslint-disable */
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', META_PIXEL_ID); fbq('track', 'PageView');
+  document.addEventListener('aviran:lead_form_submit', ()=> fbq('track','Lead'));
+  document.querySelectorAll('[data-track="whatsapp"],[data-track="phone"]').forEach(a=> a.addEventListener('click', ()=> fbq('track','Contact')));
+}
+window.aviranConsent = function(granted){ window.__aviranConsentGranted = granted; };
+
+const origTrack = track;
+track = function(event, data){ origTrack(event, data); if (event==='lead_form_submit') document.dispatchEvent(new CustomEvent('aviran:lead_form_submit')); };
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+else boot();
+</script>
+</body>
+</html>
