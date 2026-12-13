@@ -1,0 +1,406 @@
+[
+ {
+  "name": "balloon-column-crown-black-gold",
+  "category": "balloons",
+  "alt": "עמוד בלונים בשחור, זהב ולבן עם כתר זהב באולם אירועים",
+  "width": 864,
+  "height": 1152,
+  "aspect": 0.75,
+  "gallery": true,
+  "sources": [
+   {
+    "w": 480,
+    "h": 640,
+    "webp": "balloon-column-crown-black-gold-480w.webp",
+    "webpBytes": 23904,
+    "avif": "balloon-column-crown-black-gold-480w.avif",
+    "avifBytes": 19033
+   },
+   {
+    "w": 864,
+    "h": 1152,
+    "webp": "balloon-column-crown-black-gold-864w.webp",
+    "webpBytes": 54428
+   }
+  ]
+ },
+ {
+  "name": "balloon-arch-blue-silver-stars",
+  "category": "balloons",
+  "alt": "קשת בלונים בכחול, כסף ולבן עם כוכבים בכניסה לאירוע בגינה",
+  "width": 864,
+  "height": 1152,
+  "aspect": 0.75,
+  "gallery": true,
+  "sources": [
+   {
+    "w": 480,
+    "h": 640,
+    "webp": "balloon-arch-blue-silver-stars-480w.webp",
+    "webpBytes": 77664,
+    "avif": "balloon-arch-blue-silver-stars-480w.avif",
+    "avifBytes": 46872
+   },
+   {
+    "w": 864,
+    "h": 1152,
+    "webp": "balloon-arch-blue-silver-stars-864w.webp",
+    "webpBytes": 216944,
+    "avif": "balloon-arch-blue-silver-stars-864w.avif",
+    "avifBytes": 136863
+   }
+  ]
+ },
+ {
+  "name": "bouncy-castles-slides",
+  "category": "inflatables",
+  "alt": "שני מתנפחים צבעוניים עם מגלשות על דשא",
+  "width": 1600,
+  "height": 1200,
+  "aspect": 1.3333,
+  "gallery": true,
+  "sources": [
+   {
+    "w": 480,
+    "h": 360,
+    "webp": "bouncy-castles-slides-480w.webp",
+    "webpBytes": 32046,
+    "avif": "bouncy-castles-slides-480w.avif",
+    "avifBytes": 20600
+   },
+   {
+    "w": 960,
+    "h": 720,
+    "webp": "bouncy-castles-slides-960w.webp",
+    "webpBytes": 110434,
+    "avif": "bouncy-castles-slides-960w.avif",
+    "avifBytes": 73453
+   },
+   {
+    "w": 1600,
+    "h": 1200,
+    "webp": "bouncy-castles-slides-1600w.webp",
+    "webpBytes": 263778,
+    "avif": "bouncy-castles-slides-1600w.avif",
+    "avifBytes": 191436
+   }
+  ]
+ },
+ {
+  "name": "balloon-arch-soccer-birthday",
+  "category": "balloons",
+  "alt": "קשת בלונים בשחור, צהוב וזהב בעיצוב כדורגל ליום הולדת",
+  "width": 864,
+  "height": 1152,
+  "aspect": 0.75,
+  "gallery": true,
+  "sources": [
+   {
+    "w": 480,
+    "h": 640,
+    "webp": "balloon-arch-soccer-birthday-480w.webp",
+    "webpBytes": 54820,
+    "avif": "balloon-arch-soccer-birthday-480w.avif",
+    "avifBytes": 34985
+   },
+   {
+    "w": 864,
+    "h": 1152,
+    "webp": "balloon-arch-soccer-birthday-864w.webp",
+    "webpBytes": 137590,
+    "avif": "balloon-arch-soccer-birthday-864w.avif",
+    "avifBytes": 95852
+   }
+  ],
+  "note": "Child photos and child name on the banner were blurred for privacy. Confirm with the client before publishing."
+ },
+ {
+  "name": "balloon-arch-soccer-street",
+  "category": "balloons",
+  "alt": "קשת בלונים בשחור וצהוב עם שלט יום הולדת בכדורגל בכניסה לבניין",
+  "width": 1536,
+  "height": 2048,
+  "aspect": 0.75,
+  "gallery": false,
+  "sources": [
+   {
+    "w": 480,
+    "h": 640,
+    "webp": "balloon-arch-soccer-street-480w.webp",
+    "webpBytes": 66632,
+    "avif": "balloon-arch-soccer-street-480w.avif",
+    "avifBytes": 40060
+   },
+   {
+    "w": 960,
+    "h": 1280,
+    "webp": "balloon-arch-soccer-street-960w.webp",
+    "webpBytes": 229636,
+    "avif": "balloon-arch-soccer-street-960w.avif",
+    "avifBytes": 140495
+   },
+   {
+    "w": 1536,
+    "h": 2048,
+    "webp": "balloon-arch-soccer-street-1536w.webp",
+    "webpBytes": 435224,
+    "avif": "balloon-arch-soccer-street-1536w.avif",
+    "avifBytes": 305888
+   }
+  ],
+  "note": "Child photos and child name on the banner were blurred for privacy. Confirm with the client before publishing."
+ },
+ {
+  "name": "mascot-baby-blue",
+  "category": "mascots",
+  "alt": "תחפושת מתנפחת של תינוק בכחול",
+  "width": 900,
+  "height": 1600,
+  "aspect": 0.5625,
+  "gallery": true,
+  "sources": [
+   {
+    "w": 480,
+    "h": 853,
+    "webp": "mascot-baby-blue-480w.webp",
+    "webpBytes": 21700
+   },
+   {
+    "w": 900,
+    "h": 1600,
+    "webp": "mascot-baby-blue-900w.webp",
+    "webpBytes": 47942
+   }
+  ]
+ },
+ {
+  "name": "balloon-column-star-blue-gold",
+  "category": "balloons",
+  "alt": "עמוד בלונים בכחול, זהב ולבן עם כוכב זהב",
+  "width": 864,
+  "height": 1152,
+  "aspect": 0.75,
+  "gallery": true,
+  "sources": [
+   {
+    "w": 480,
+    "h": 640,
+    "webp": "balloon-column-star-blue-gold-480w.webp",
+    "webpBytes": 24688,
+    "avif": "balloon-column-star-blue-gold-480w.avif",
+    "avifBytes": 17796
+   },
+   {
+    "w": 864,
+    "h": 1152,
+    "webp": "balloon-column-star-blue-gold-864w.webp",
+    "webpBytes": 61358,
+    "avif": "balloon-column-star-blue-gold-864w.avif",
+    "avifBytes": 48043
+   }
+  ]
+ },
+ {
+  "name": "mascot-baby-pink",
+  "category": "mascots",
+  "alt": "תחפושת מתנפחת של תינוקת בורוד עם פפיון",
+  "width": 1200,
+  "height": 1600,
+  "aspect": 0.75,
+  "gallery": true,
+  "sources": [
+   {
+    "w": 480,
+    "h": 640,
+    "webp": "mascot-baby-pink-480w.webp",
+    "webpBytes": 18124
+   },
+   {
+    "w": 960,
+    "h": 1280,
+    "webp": "mascot-baby-pink-960w.webp",
+    "webpBytes": 43274
+   },
+   {
+    "w": 1200,
+    "h": 1600,
+    "webp": "mascot-baby-pink-1200w.webp",
+    "webpBytes": 58228
+   }
+  ]
+ },
+ {
+  "name": "food-machines-table",
+  "category": "food",
+  "alt": "מכונות צמר גפן, פופקורן וברד על שולחן באירוע בחוץ",
+  "width": 1600,
+  "height": 1200,
+  "aspect": 1.3333,
+  "gallery": true,
+  "sources": [
+   {
+    "w": 480,
+    "h": 360,
+    "webp": "food-machines-table-480w.webp",
+    "webpBytes": 32578,
+    "avif": "food-machines-table-480w.avif",
+    "avifBytes": 20599
+   },
+   {
+    "w": 960,
+    "h": 720,
+    "webp": "food-machines-table-960w.webp",
+    "webpBytes": 100804,
+    "avif": "food-machines-table-960w.avif",
+    "avifBytes": 65227
+   },
+   {
+    "w": 1600,
+    "h": 1200,
+    "webp": "food-machines-table-1600w.webp",
+    "webpBytes": 203648,
+    "avif": "food-machines-table-1600w.avif",
+    "avifBytes": 147217
+   }
+  ]
+ },
+ {
+  "name": "hotdog-roller",
+  "category": "food",
+  "alt": "מכונת נקניקיות עם גלילים חמים מלאה בנקניקיות",
+  "width": 768,
+  "height": 1024,
+  "aspect": 0.75,
+  "gallery": true,
+  "sources": [
+   {
+    "w": 480,
+    "h": 640,
+    "webp": "hotdog-roller-480w.webp",
+    "webpBytes": 40600,
+    "avif": "hotdog-roller-480w.avif",
+    "avifBytes": 27648
+   },
+   {
+    "w": 768,
+    "h": 1024,
+    "webp": "hotdog-roller-768w.webp",
+    "webpBytes": 77084,
+    "avif": "hotdog-roller-768w.avif",
+    "avifBytes": 58599
+   }
+  ]
+ },
+ {
+  "name": "balloon-column-12-rose-gold",
+  "category": "balloons",
+  "alt": "עמוד בלונים בוורוד ורוז גולד עם המספר 12 וכתר",
+  "width": 864,
+  "height": 1152,
+  "aspect": 0.75,
+  "gallery": true,
+  "sources": [
+   {
+    "w": 480,
+    "h": 640,
+    "webp": "balloon-column-12-rose-gold-480w.webp",
+    "webpBytes": 17320
+   },
+   {
+    "w": 864,
+    "h": 1152,
+    "webp": "balloon-column-12-rose-gold-864w.webp",
+    "webpBytes": 45390
+   }
+  ]
+ },
+ {
+  "name": "popcorn-cotton-candy-cart",
+  "category": "food",
+  "alt": "עגלת נירוסטה עם מכונת פופקורן ומכונת צמר גפן באירוע",
+  "width": 768,
+  "height": 1024,
+  "aspect": 0.75,
+  "gallery": true,
+  "sources": [
+   {
+    "w": 480,
+    "h": 640,
+    "webp": "popcorn-cotton-candy-cart-480w.webp",
+    "webpBytes": 30834,
+    "avif": "popcorn-cotton-candy-cart-480w.avif",
+    "avifBytes": 23301
+   },
+   {
+    "w": 768,
+    "h": 1024,
+    "webp": "popcorn-cotton-candy-cart-768w.webp",
+    "webpBytes": 69790,
+    "avif": "popcorn-cotton-candy-cart-768w.avif",
+    "avifBytes": 54725
+   }
+  ],
+  "note": "A man stands behind the cart; identity unknown, caption neutrally."
+ },
+ {
+  "name": "balloon-column-orange-black",
+  "category": "balloons",
+  "alt": "עמוד בלונים בכתום ושחור",
+  "width": 864,
+  "height": 1152,
+  "aspect": 0.75,
+  "gallery": true,
+  "sources": [
+   {
+    "w": 480,
+    "h": 640,
+    "webp": "balloon-column-orange-black-480w.webp",
+    "webpBytes": 23294,
+    "avif": "balloon-column-orange-black-480w.avif",
+    "avifBytes": 18191
+   },
+   {
+    "w": 864,
+    "h": 1152,
+    "webp": "balloon-column-orange-black-864w.webp",
+    "webpBytes": 48944
+   }
+  ]
+ },
+ {
+  "name": "packages-flyer",
+  "category": "packages",
+  "alt": "פלאייר החבילות של אבירן דוכני מזון ואירועים",
+  "width": 1085,
+  "height": 1450,
+  "aspect": 0.7483,
+  "gallery": false,
+  "sources": [
+   {
+    "w": 480,
+    "h": 641,
+    "webp": "packages-flyer-480w.webp",
+    "webpBytes": 90924,
+    "avif": "packages-flyer-480w.avif",
+    "avifBytes": 55099
+   },
+   {
+    "w": 960,
+    "h": 1283,
+    "webp": "packages-flyer-960w.webp",
+    "webpBytes": 221236,
+    "avif": "packages-flyer-960w.avif",
+    "avifBytes": 133645
+   },
+   {
+    "w": 1085,
+    "h": 1450,
+    "webp": "packages-flyer-1085w.webp",
+    "webpBytes": 256206,
+    "avif": "packages-flyer-1085w.avif",
+    "avifBytes": 161595
+   }
+  ],
+  "file": "packages-flyer.webp"
+ }
+]

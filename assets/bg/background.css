@@ -1,0 +1,13 @@
+/* Light festive background. ~1 KB SVG tile + CSS-only soft blobs. Tokens match the v3 design system. */
+:root{ --cream:#FFF8EC; --cream-2:#FFF1D6; }
+.page-bg{
+  background-color:var(--cream);
+  background-image:url("festive-pattern.svg"),
+    radial-gradient(60vmax 50vmax at 100% 0%, rgba(244,197,92,.22), transparent 60%),
+    radial-gradient(50vmax 40vmax at 0% 35%, rgba(216,52,58,.07), transparent 60%),
+    radial-gradient(55vmax 45vmax at 100% 75%, rgba(44,91,214,.07), transparent 60%);
+  background-size:240px 240px, 100% 100%, 100% 100%, 100% 100%;
+  background-repeat:repeat, no-repeat, no-repeat, no-repeat;
+  background-attachment:scroll; /* never fixed: fixed backgrounds jank on mobile */
+}
+@media (max-width:640px){ .page-bg{ background-size:180px 180px,100% 100%,100% 100%,100% 100%; } }
