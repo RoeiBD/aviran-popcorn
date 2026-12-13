@@ -14,6 +14,7 @@
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0D0807">
 
+<link rel="preload" href="assets/poster-start.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="preload" href="assets/fonts/frank-ruhl-libre-hebrew.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/heebo-hebrew.woff2" as="font" type="font/woff2" crossorigin>
 
@@ -174,6 +175,7 @@ html, body{ overflow-x:clip; }
   .s2-card{ padding:var(--s-3) var(--s-4); }
   #dashes, #scrollhint{ bottom:calc(var(--bar-h) + var(--s-2)); }
   .cue{ block-size:var(--s-6); }
+  #scrollhint span{ display:none; }
   @keyframes cue{ 0%{ transform:translateY(0); opacity:0; } 20%,80%{ opacity:1; } 100%{ transform:translateY(var(--s-5)); opacity:0; } }
 }
 
@@ -1186,38 +1188,60 @@ async function decodeClip(clip, buf){
 }
 
 let introStarted = false;
+// data saver or a slow connection gets the still images instead of the video
+const conn = navigator.connection;
+const lowData = !!conn && (conn.saveData || ['slow-2g','2g','3g'].includes(conn.effectiveType));
+
 async function initFilm(){
-  const pStart = loadImg(POSTER_START_URL).then(i=>{ posters.start = i; needsDraw = true; });
-  loadImg(POSTER_FULL_URL).then(i=> posters.full = i);
-  loadImg(POSTER_INSIDE_URL).then(i=> posters.inside = i);
-  loadImg(POSTER_END_URL).then(i=> posters.end = i);
-  await pStart;
-  const fetchClip = (u)=> fetch(u).then(r=>{ if (!r.ok) throw new Error('HTTP '+r.status); return r.arrayBuffer(); });
+  const poster = (key, url)=> loadImg(url).then(i=>{ posters[key] = i; needsDraw = true; });
+  const otherPosters = ()=> Promise.all([poster('full', POSTER_FULL_URL), poster('inside', POSTER_INSIDE_URL), poster('end', POSTER_END_URL)]);
+  await poster('start', POSTER_START_URL);
+  if (lowData){
+    await otherPosters();
+    decodeMode = 'stills';
+    startIntro();
+    return;
+  }
+  const fetchClip = (u)=>{
+    const p = fetch(u).then(r=>{ if (!r.ok) throw new Error('HTTP '+r.status); return r.arrayBuffer(); });
+    p.catch(()=>{});   // awaited below; this only stops an early "unhandled" report
+    return p;
+  };
+  // clip A first; B and C wait until A is decoded or the visitor starts scrolling
+  let rest = null;
+  const fetchRest = ()=> rest || (rest = { B: fetchClip(CLIP_B_URL), C: fetchClip(CLIP_C_URL) });
   if ('VideoDecoder' in window && 'EncodedVideoChunk' in window){
     try{
+      const bufA = fetchClip(CLIP_A_URL);
+      window.addEventListener('scroll', fetchRest, {once:true, passive:true});
       if (!window.MP4Box){
         try{ await loadScript(MP4BOX_URL); }catch(e){ await loadScript(MP4BOX_CDN_URL); }
       }
-      const bufs = { A: fetchClip(CLIP_A_URL), B: fetchClip(CLIP_B_URL), C: fetchClip(CLIP_C_URL) };
       decodeMode = 'webcodecs';
-      await decodeClip('A', await bufs.A);
+      await decodeClip('A', await bufA);
       startIntro();
-      await decodeClip('B', await bufs.B);
-      await decodeClip('C', await bufs.C);
-      console.info('aviran: film decoded', COUNTS);
+      await decodeClip('B', await fetchRest().B);
+      await decodeClip('C', await fetchRest().C);
+      console.info('aviran: film decoded', JSON.stringify(COUNTS));
+      otherPosters();
       return;
     }catch(err){
-      console.info('aviran: webcodecs failed, using <video> fallback', err);
+      console.info('aviran: webcodecs failed, using <video> fallback', String(err));
     }
   }
+  otherPosters();
   try{
     for (const [k,u] of [['A',CLIP_A_URL],['B',CLIP_B_URL],['C',CLIP_C_URL]]){
       const v = document.createElement('video');
-      v.muted = true; v.playsInline = true; v.preload = 'auto'; v.src = u; v.load();
+      v.muted = true; v.playsInline = true; v.preload = k === 'A' ? 'auto' : 'none'; v.src = u;
       VIDS[k] = v;
     }
+    const loadRest = ()=>{ for (const v of [VIDS.B, VIDS.C]) if (v.preload !== 'auto'){ v.preload = 'auto'; v.load(); } };
+    window.addEventListener('scroll', loadRest, {once:true, passive:true});
+    VIDS.A.load();
     await new Promise((res, rej)=>{ VIDS.A.addEventListener('loadeddata', res, {once:true}); VIDS.A.addEventListener('error', rej, {once:true}); setTimeout(rej, 8000); });
     decodeMode = 'video';
+    loadRest();
   }catch(e){
     decodeMode = 'stills';
   }
@@ -1271,18 +1295,18 @@ function renderUI(s){
   scrollHintEl.style.opacity = 1 - seg(s,.03,.05);
 
   // the title waits until the machine has grown past the top edge
-  const s1in = ramp(s,.21,.27), s1out = 1 - ramp(s,.32,.36);
+  const s1in = ramp(s,.27,.31), s1out = 1 - ramp(s,.38,.42);
   setPanel(panels.s1, Math.min(s1in,s1out), s1in < 1 ? 24*(1-s1in) : -24*(1-s1out));
 
-  const s2in = ramp(s,.37,.43), s2out = 1 - ramp(s,.54,.60);
+  const s2in = ramp(s,.43,.48), s2out = 1 - ramp(s,.58,.63);
   setPanel(panels.s2, Math.min(s2in,s2out), 24*(1-s2in));
-  s2Cards.forEach((card,i)=>{ card.style.opacity = ramp(s, .39+.03*i, .46+.03*i); });
+  s2Cards.forEach((card,i)=>{ card.style.opacity = ramp(s, .45+.03*i, .51+.03*i); });
 
   // stays until the stage itself scrolls away, so the story never ends on a black screen
   const s3 = ramp(s,.66,.74);
   setPanel(panels.s3, s3, 24*(1-s3));
 
-  const phase = s < .365 ? 0 : (s < .63 ? 1 : 2);
+  const phase = s < .425 ? 0 : (s < .645 ? 1 : 2);
   dashEls.forEach((d,i)=> d.classList.toggle('active', i===phase));
   dashesEl.style.opacity = s > .08 && s < .95 ? 1 : 0;
 }
