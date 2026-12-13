@@ -13,12 +13,15 @@
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0D0807">
 
-<!-- Dev-only font CDN. For production, self-host woff2 subsets in /fonts/ with @font-face + font-display:swap, and preload only Frank Ruhl Libre 900 + Heebo 500. -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700;900&family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/frank-ruhl-libre-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/heebo-hebrew.woff2" as="font" type="font/woff2" crossorigin>
 
 <style>
+@font-face{ font-family:'Frank Ruhl Libre'; font-style:normal; font-weight:900; font-display:block; src:url('assets/fonts/frank-ruhl-libre-hebrew.woff2') format('woff2'); unicode-range:U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F; }
+@font-face{ font-family:'Frank Ruhl Libre'; font-style:normal; font-weight:900; font-display:block; src:url('assets/fonts/frank-ruhl-libre-latin.woff2') format('woff2'); unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face{ font-family:'Heebo'; font-style:normal; font-weight:400 800; font-display:swap; src:url('assets/fonts/heebo-hebrew.woff2') format('woff2'); unicode-range:U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F; }
+@font-face{ font-family:'Heebo'; font-style:normal; font-weight:400 800; font-display:swap; src:url('assets/fonts/heebo-latin.woff2') format('woff2'); unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
 :root{
   /* surfaces – --bg MUST stay #0D0807, it matches the clip edges */
   --bg:#0D0807; --surface-1:#15100C; --surface-2:#1D1611; --surface-3:#2A2019;
@@ -54,11 +57,14 @@
 html{ background:var(--bg); }
 body{
   margin:0; background:var(--bg); color:var(--text);
-  font-family:'Heebo', sans-serif; font-weight:400;
+  font-family:'Heebo', sans-serif; font-weight:400; font-size:var(--fs-body); line-height:1.6;
   -webkit-font-smoothing:antialiased; overflow-x:hidden;
 }
-h1,h2,h3{ font-family:'Frank Ruhl Libre', serif; font-weight:900; margin:0; letter-spacing:normal; }
-p{ margin:0; }
+h1,h2,h3{ font-family:'Frank Ruhl Libre', serif; font-weight:900; margin:0; line-height:1.06; letter-spacing:-.01em; text-wrap:balance; font-synthesis:none; }
+p{ margin:0; max-width:62ch; text-wrap:pretty; }
+.num, .nav-phone, input[type="tel"], bdi{ font-variant-numeric:tabular-nums; }
+.eyebrow{ display:flex; align-items:center; gap:var(--s-3); font-size:var(--fs-eyebrow); font-weight:700; letter-spacing:.12em; color:var(--gold); }
+.eyebrow::before{ content:""; inline-size:24px; block-size:1px; background:var(--gold); flex:none; }
 img{ max-width:100%; display:block; }
 a{ color:inherit; text-decoration:none; }
 button{ font-family:inherit; cursor:pointer; border:none; background:none; color:inherit; }
@@ -74,7 +80,7 @@ bdi{ unicode-bidi:isolate; }
 .skip-link:focus{ transform:none; }
 html, body{ overflow-x:clip; }
 #mobile-menu{ display:none; }
-.panel h1, .panel h2, .panel h3, .panel p, .panel .chip{ text-shadow:0 2px 18px rgba(0,0,0,.9), 0 0 2px rgba(0,0,0,.6); }
+.panel h1, .panel h2, .panel h3, .panel p{ text-shadow:0 2px 30px rgba(13,8,7,.85), 0 0 2px rgba(13,8,7,.6); }
 
 /* ---------- desktop scaling ---------- */
 @media (min-width:821px){
@@ -141,7 +147,6 @@ html, body{ overflow-x:clip; }
 .s0-copy,.offer-badge,.s1-title,.s1-chips,.s2-wrap,.s3-wrap{ position:absolute; }
 .panel.live{ pointer-events:auto; }
 .panel .vignette{ position:absolute; inset:-24px; z-index:-1; background:radial-gradient(ellipse at center, var(--scrim-50), transparent 70%); }
-.eyebrow{ color:var(--gold); font-weight:700; }
 .muted{ color:var(--text-2); }
 .offer-badge{
   background:var(--red); border-radius:10px 10px 10px 0; color:var(--on-red); text-align:center;
@@ -442,7 +447,7 @@ footer .legal{ margin-top:30px; color:var(--text-2); font-size:13px; display:fle
           <p class="muted">פופקורן, סוכר (שערות סבתא), נקניקיות, וופל בלגי, גלידה אמריקאית ועוד. לשימוש עצמי או עם מפעיל, לאירועים של עד 50 אורחים.</p>
           <div class="s0-btns">
             <a class="btn btn-primary" data-track="whatsapp" data-loc="hero" href="#" target="_blank" rel="noopener">קבלו הצעת מחיר בוואטסאפ</a>
-            <a class="btn btn-outline" data-track="phone" data-loc="hero" href="#">התקשרו 054-6111155</a>
+            <a class="btn btn-outline" data-track="phone" data-loc="hero" href="#">התקשרו <bdi dir="ltr">054-6111155</bdi></a>
           </div>
         </div>
         <div class="offer-badge">מבצע: 4 מכונות במחיר 3<small>מכונה רביעית מתנה</small></div>
@@ -625,7 +630,7 @@ footer .legal{ margin-top:30px; color:var(--text-2); font-size:13px; display:fle
         <div class="side-contact reveal">
           <p style="font-weight:700;">או דברו איתי עכשיו</p>
           <a class="btn btn-wa" data-track="whatsapp" data-loc="lead_side" href="#" target="_blank" rel="noopener">וואטסאפ</a>
-          <a class="btn btn-outline" data-track="phone" data-loc="lead_side" href="#">התקשרו 054-6111155</a>
+          <a class="btn btn-outline" data-track="phone" data-loc="lead_side" href="#">התקשרו <bdi dir="ltr">054-6111155</bdi></a>
           <div class="info">
             <div>📍 משורר השואה 4, ראשון לציון</div>
             <div>🕒 א׳–ה׳ 9:00–17:00</div>
