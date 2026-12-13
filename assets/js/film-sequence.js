@@ -1,4 +1,7 @@
 /*! film-sequence.js — scroll-scrubbed WebP frame sequence (reference implementation, no deps, ~8 KB)
+ * Changes from the reference pack: resize redraws in the same frame, onFrame() hook, poster preferred at t≈0,
+ * stats() does not allocate the full set,
+ * the intro waits for its own full frames so it never plays from the 320px set.
  * Usage:
  *   import { createFilm } from './assets/js/film-sequence.js';
  *   createFilm({ story, stage, card, canvas, poster, manifest, base:'assets/' });
@@ -25,7 +28,7 @@ export function createFilm(o) {
   const tiny = mkSet('tiny'), sets = { mobile: null, desktop: null };
   const full = () => sets[setName] || (sets[setName] = mkSet(setName));
   let introT = 0, introOn = !lite && scrollY < 4, introStart = 0, dirty = true, lastKey = '', fullStarted = false;
-  let W = 0, H = 0, dpr = 1, sTarget = 0;
+  let W = 0, H = 0, dpr = 1, sTarget = 0, padB = 0;
 
   function mkSet(name) {
     const m = manifest.sets[name];
@@ -86,11 +89,12 @@ export function createFilm(o) {
   // ---------- layout: view rect in 1920x1080 source space ----------
   function viewRect(e) {
     const asp = W / H;
-    // fit the machine (start) -> cover the frame (expanded)
-    let fw = Math.max(MACHINE.w, MACHINE.h * asp); let fh = fw / asp;
-    let cw = Math.min(1920, 1080 * asp); let ch = cw / asp;
+    // start: fit the machine above padB (room for the buttons that float on the card) -> end: cover the frame
+    const s0 = Math.min(W / MACHINE.w, (H - padB) / MACHINE.h);
+    const fw = W / s0, fh = H / s0, fy = MACHINE.y + MACHINE.h / 2 + padB / 2 / s0;
+    const cw = Math.min(1920, 1080 * asp), ch = cw / asp;
     const k = sm(e), w = fw + (cw - fw) * k, h = fh + (ch - fh) * k;
-    const cx = 960, cy = (MACHINE.y + MACHINE.h / 2) * (1 - k) + 540 * k;
+    const cx = 960, cy = fy * (1 - k) + 540 * k;
     return { x: cx - w / 2, y: cy - h / 2, w, h };
   }
   function drawImg(img, set, V) {
@@ -111,21 +115,28 @@ export function createFilm(o) {
     let best = null, bd = 0.025;                                     // nearby decoded full frame
     for (const [k, b] of f.bmps) { const d = Math.abs(f.m.t[k] - t); if (d < bd) { bd = d; best = [b, f, 'f' + k]; } }
     if (best) return best;
+    const still = () => [poster, { m: { srcCrop1080p: posterCrop() } }, 'p'];
+    const posterReady = poster && poster.complete && poster.naturalWidth;
+    if (posterReady && t < 0.008) return still();
     let ti = nearestIdx(tiny, t), tb = null, td = 9;                 // nearest decoded tiny frame
     for (const [k, b] of tiny.bmps) { const d = Math.abs(tiny.m.t[k] - t); if (d < td) { td = d; tb = [b, tiny, 't' + k]; } }
     if (tb) return tb;
-    return poster && poster.complete && poster.naturalWidth ? [poster, { m: { srcCrop1080p: posterCrop() } }, 'p'] : null;
+    return posterReady ? still() : null;
   }
   const posterCrop = () => poster.naturalWidth / poster.naturalHeight < 1.2 ? [480, 0, 1440, 1080] : [0, 0, 1920, 1080];
 
   function frame(now) {
     requestAnimationFrame(frame);
     if (introOn && introStart) { introT = clamp((now - introStart) / 2400); if (introT >= 1) introOn = false; dirty = true; }
-    if (!dirty) return; dirty = false;
+    if (dirty) render();
+  }
+  function render() {
+    dirty = false;
     const s = sTarget, e = sm(seg(s, 0, 0.28)), t = curT(), end = sm(seg(t, segs.END[0], 1));
     story.style.setProperty('--s', s.toFixed(4)); story.style.setProperty('--e', e.toFixed(4));
     story.style.setProperty('--t', t.toFixed(4)); story.style.setProperty('--end', end.toFixed(4));
-    if (lite) return;
+    if (o.onFrame) o.onFrame({ s, e, t, end });
+    if (lite || !W || !H) return;
     const p = pickFrame(t); if (!p) return;
     const V = viewRect(e), key = p[2] + '|' + W + '|' + V.w.toFixed(1) + V.y.toFixed(1);
     if (key === lastKey) return; lastKey = key;
@@ -136,7 +147,7 @@ export function createFilm(o) {
   function resize() {
     const r = card.getBoundingClientRect(); dpr = Math.min(devicePixelRatio || 1, 2);
     if (Math.abs(r.width - W) < 1 && Math.abs(r.height - H) < 1) return;
-    W = r.width; H = r.height; canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); lastKey = ''; dirty = true;
+    W = r.width; H = r.height; canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); padB = parseFloat(getComputedStyle(card).getPropertyValue('--pad-b')) || 0; lastKey = ''; render();
   }
   function startFull() {
     if (fullStarted || lite) return; fullStarted = true;
@@ -146,20 +157,31 @@ export function createFilm(o) {
     go();
     function go() { const n = pump(f, mqMobile.matches ? 4 : 6); addEventListener('scroll', n, { passive: true }); }
   }
+  // the pop & fill plays sharp: its full frames are fetched right after load, ahead of the rest of the set
+  const introFrames = set => set.m.t.filter(t => t <= tA + 1e-4).length;
+  function loadIntro() {
+    if (!introOn) return;
+    if (!tiny.state.every(x => x >= 2)) return void setTimeout(loadIntro, 100);
+    const f = full(), n = introFrames(f); let next = 0;
+    const one = () => { if (next < n && introOn) fetchOne(f, next++, 'low').then(one); };
+    for (let k = 0; k < 4; k++) one();
+  }
   addEventListener('scroll', () => { sTarget = scrollS(); dirty = true; if (sTarget > 0.002) introOn = false; startFull(); }, { passive: true });
   new ResizeObserver(() => { resize(); }).observe(card);
-  mqMobile.addEventListener('change', () => { setName = mqMobile.matches ? 'mobile' : 'desktop'; if (fullStarted) { fullStarted = false; startFull(); } dirty = true; });
+  mqMobile.addEventListener('change', () => { const old = sets[setName]; if (old) { old.bmps.forEach(b => b.close && b.close()); old.bmps.clear(); } setName = mqMobile.matches ? 'mobile' : 'desktop'; if (fullStarted) { fullStarted = false; startFull(); } dirty = true; });
   sTarget = scrollS(); resize(); requestAnimationFrame(frame);
-  if (lite) { story.classList.add('film-lite'); return { lite: true }; }
+  const api = { lite, get s() { return sTarget; }, get t() { return curT(); },
+    stats: () => ({ set: setName, tiny: tiny.bmps.size, blobs: sets[setName] ? sets[setName].state.filter(x => x === 2).length : 0, decoded: sets[setName] ? sets[setName].bmps.size : 0 }) };
+  if (lite) { story.classList.add('film-lite'); return api; }
   // tiny set right after first paint; full set after load+idle, or at first scroll, whichever comes first
   requestAnimationFrame(() => pump(tiny, 4));
   // full set: on the first interaction, or 2.5 s after the load event (keeps the pre-load transfer tiny)
   ['touchstart', 'pointerdown', 'wheel', 'keydown'].forEach(ev => addEventListener(ev, startFull, { once: true, passive: true }));
   const idle = cb => ('requestIdleCallback' in self) ? requestIdleCallback(cb, { timeout: 1500 }) : setTimeout(cb, 300);
-  const afterLoad = () => setTimeout(() => idle(startFull), 2500);
+  const afterLoad = () => { idle(loadIntro); setTimeout(() => idle(startFull), 2500); };
   document.readyState === 'complete' ? afterLoad() : addEventListener('load', afterLoad, { once: true });
-  // intro (pop & fill) autoplays once the first A frames are decoded; any scroll cancels it instantly
-  const iv = setInterval(() => { const f = sets[setName]; const ok = f && f.bmps.size >= 3 || tiny.bmps.size >= 6;
+  // intro (pop & fill) autoplays once its full frames are in (the poster holds until then); any scroll cancels it instantly
+  const iv = setInterval(() => { const f = sets[setName]; const ok = f && f.bmps.size >= 3 && f.state.slice(0, introFrames(f)).every(x => x >= 2);
     if (!introOn) clearInterval(iv); else if (ok) { introStart = performance.now(); clearInterval(iv); } }, 120);
-  return { get t() { return curT(); }, stats: () => ({ set: setName, tiny: tiny.bmps.size, blobs: full().state.filter(x => x === 2).length, decoded: full().bmps.size }) };
+  return api;
 }
