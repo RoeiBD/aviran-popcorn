@@ -20,7 +20,8 @@ const META_PIXEL_ID = '';          // Meta pixel number
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
 const idle = (fn) => ('requestIdleCallback' in window ? requestIdleCallback(fn, { timeout: 2000 }) : setTimeout(fn, 500));
-const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// the device setting, or "stop animations" in the accessibility menu
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches || !!document.documentElement.dataset.a11yMotion;
 const params = new URLSearchParams(location.search);
 
 /* ---------- tracking ---------- */
@@ -72,6 +73,7 @@ const startFilm = () => {
   window.__film = createFilm({
     story, stage: $('.stage'), card: $('#card'), canvas: $('#film'), poster: $('#poster'),
     manifest: JSON.parse($('#film-manifest').textContent), base: 'assets/',
+    lite: document.documentElement.dataset.a11yMotion ? true : undefined,
     onFrame({ s, t }) {
       story.classList.toggle('past-hero', s > 0.08);
       if (!completed && t >= 0.999) { completed = true; track('story_complete'); }

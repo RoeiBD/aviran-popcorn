@@ -1,0 +1,38 @@
+/* Accessibility menu and the display preferences it switches. */
+.a11y-btn{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:0;border:2px solid #FFFFFF;border-radius:50%;background:#1F4BB5;color:#FFFFFF;cursor:pointer}
+.a11y-btn[hidden]{display:none}
+.a11y-btn svg{width:26px;height:26px;fill:currentColor}
+#a11y-dialog{width:min(420px,calc(100vw - 24px));max-height:calc(100vh - 24px);padding:20px;border:2px solid var(--ink);border-radius:20px;background:var(--surface);color:var(--ink);font-family:var(--font-b);font-size:var(--fs-0);overflow:auto}
+#a11y-dialog::backdrop{background:rgba(14,9,7,.55)}
+#a11y-dialog h2{margin:0 0 12px;font:700 var(--fs-1)/1.2 var(--font-d)}
+#a11y-dialog fieldset{margin:0 0 12px;padding:0;border:0;min-width:0}
+#a11y-dialog legend{margin-bottom:6px;padding:0;font-weight:700}
+.a11y-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.a11y-list{display:grid;gap:8px}
+#a11y-dialog button{min-height:48px;padding:6px 12px;border:2px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:700 var(--fs-0)/1.3 var(--font-b);cursor:pointer}
+#a11y-dialog button[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:var(--surface)}
+.a11y-list button{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:start}
+.a11y-list button[aria-pressed="true"]::after{content:"✓ פעיל"}
+.a11y-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:16px}
+.a11y-foot a{display:flex;align-items:center;min-height:44px;font-weight:700}
+
+/* ---------- preferences ---------- */
+html[data-a11y-text="1"]{--fz:1.15}
+html[data-a11y-text="2"]{--fz:1.3}
+/* the logo caption does not fit the bar on a narrow phone at these sizes; the business name stays */
+@media (max-width:420px){html[data-a11y-text] .brand small{display:none}}
+html[data-a11y-text] .btn{white-space:normal;text-align:center}
+html[data-a11y-text] .hero-ctas .btn{flex:1 1 40%;min-width:0}
+
+html[data-a11y-contrast]{--cream:#FFFFFF;--cream-2:#FFFFFF;--surface:#FFFFFF;--line:#000000;--ink:#000000;--ink-2:#000000;--gold-text:#000000;--red:#8B0000;--red-text:#8B0000;--wa:#06502A;--vip-a:#FFFFFF;--vip-b:#FFFFFF;--nav-bg:#FFFFFF;--bar-bg:#FFFFFF}
+html[data-a11y-contrast] body,html[data-a11y-contrast] .page-bg{background-image:none}
+html[data-a11y-contrast] a:not(.btn):not(.fab){color:#00227A}
+html[data-a11y-contrast] .btn-call{background:#FFFFFF;color:#000000;border-color:#000000}
+
+html[data-a11y-links] a{text-decoration:underline!important;text-decoration-thickness:2px!important;text-underline-offset:3px}
+html[data-a11y-links] a:not(.btn):not(.fab):not(.brand){outline:2px dashed currentColor;outline-offset:-2px}
+
+html[data-a11y-font]{--font-d:Arial,"Helvetica Neue",sans-serif;--font-b:Arial,"Helvetica Neue",sans-serif}
+
+html[data-a11y-motion] *,html[data-a11y-motion] *::before,html[data-a11y-motion] *::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+html[data-a11y-motion] .reveal{opacity:1!important;transform:none!important}
